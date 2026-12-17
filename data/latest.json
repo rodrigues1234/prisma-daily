@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T13:58:20.312648+00:00",
-  "run_id": "2026-12-17-13h",
+  "updated_at": "2026-12-17T21:46:55.132914+00:00",
+  "run_id": "2026-12-17-21h",
   "version": 6,
   "sources": [
     "Al Jazeera",
@@ -36,54 +36,9 @@
   "gemini_alert": "O serviço de IA não respondeu neste run. Os artigos são mostrados sem tradução ou análise, categorizados automaticamente por fonte.",
   "articles": [
     {
-      "title": "What's in the prime minister's 10-year plan?",
-      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Flu warning ahead of Christmas parties",
-      "url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
-      "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-      "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-      "source": "Al Jazeera",
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "source": "The Guardian",
       "translated": false,
       "category": "mundo",
       "summary": "",
@@ -93,40 +48,10 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "A Model Predator",
-      "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-      "source": "Al Jazeera",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
       "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
       "source": "The Guardian",
       "translated": false,
@@ -138,11 +63,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+      "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
       "source": "The Guardian",
       "translated": false,
       "category": "mundo",
@@ -153,71 +78,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-      "source": "The Guardian",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Projeto luso-brasileiro Frevo ganha mais um estrela Michelin em Nova York",
-      "url": "https://www.publico.pt/2026/12/17/publico-brasil/noticia/projeto-lusobrasileiro-frevo-ganha-estrela-michelin-nova-york-2198492",
-      "source": "Público",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Conselho Nacional de Educação propõe que seja feito “um ensaio geral nacional” da classificação digital dos exames",
-      "url": "https://www.publico.pt/2026/12/17/sociedade/noticia/conselho-nacional-educacao-propoe-ensaio-geral-nacional-classificacao-digital-exames-2198638",
-      "source": "Público",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Falhas na classificação digital dos exames mostraram “risco de a fazer depressa e sem a preparação necessária”",
-      "url": "https://www.publico.pt/2026/12/17/sociedade/noticia/falhas-classificacao-digital-exames-mostraram-risco-depressa-preparacao-necessaria-2198617",
-      "source": "Público",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Coreia do Sul: Santa e Rudolph animam Natal subaquático no aquário de Seul",
-      "url": "https://pt.euronews.com/video/2026/12/17/coreia-do-sul-santa-e-rudolph-animam-natal-subaquatico-no-aquario-de-seul",
+      "title": "Tanzânia: inundações submergem bairros de Dar es Salaam e fazem cinco mortos",
+      "url": "https://pt.euronews.com/video/2026/12/17/tanzania-inundacoes-submergem-bairros-de-dar-es-salaam-e-fazem-cinco-mortos",
       "source": "Euronews PT",
       "translated": false,
       "category": "mundo",
@@ -228,11 +93,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Notícias do dia | 17 de dezembro 2026 - Tarde",
-      "url": "https://pt.euronews.com/video/2026/12/17/noticias-do-dia-17-de-dezembro-2026-tarde",
+      "title": "Estados Unidos: secretário do Comércio prevê acusação iminente de Alice Huang",
+      "url": "https://pt.euronews.com/2026/12/17/estados-unidos-secretario-do-comercio-preve-acusacao-iminente-de-alice-huang",
       "source": "Euronews PT",
       "translated": false,
       "category": "mundo",
@@ -243,11 +108,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Rússia introduz aulas de “educação tradicional” para centenas de raparigas",
-      "url": "https://pt.euronews.com/2026/12/17/russia-introduz-aulas-de-educacao-tradicional-para-centenas-de-raparigas",
+      "title": "Notícias do dia | 17 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/17/noticias-do-dia-17-de-dezembro-2026-noite",
       "source": "Euronews PT",
       "translated": false,
       "category": "mundo",
@@ -258,12 +123,12 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "EU hits TikTok with record fine over addictive design",
-      "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
+      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "source": "Al Jazeera",
       "translated": false,
       "category": "mundo",
       "summary": "",
@@ -273,12 +138,12 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "UK PM Andy Burnham vows to abolish the House of Lords",
-      "url": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
+      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+      "source": "Al Jazeera",
       "translated": false,
       "category": "mundo",
       "summary": "",
@@ -288,12 +153,12 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "France honors Holocaust survivor, amid row over far-right attendees",
-      "url": "https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "source": "Al Jazeera",
       "translated": false,
       "category": "mundo",
       "summary": "",
@@ -303,7 +168,52 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "translated": false,
+      "category": "breaking",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Medics viewed tiger attack victim's body without permission, inquest told",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "translated": false,
+      "category": "breaking",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Watch: Plans to abolish the House of Lords prompts Palace statement",
+      "url": "https://www.bbc.co.uk/news/videos/c6rrggn0g2kwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "translated": false,
+      "category": "breaking",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "Grande Entrevista - Sinfonia",
@@ -318,7 +228,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "Curtas: Arbitragem I",
@@ -333,7 +243,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "Curtas: Vitor Constâncio II",
@@ -348,56 +258,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Undercovered Dozen: Google, Alexandria Real Estate, ServiceNow And More",
-      "url": "https://seekingalpha.com/article/4978627-undercovered-stocks-google-alexandria-real-estate-servicenow-and-more?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Redwire: The Record Backlog Still Has To Turn Into Cash",
-      "url": "https://seekingalpha.com/article/4978626-redwire-the-record-backlog-still-has-to-turn-into-cash?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Fabrinet: Growth Is Increasing And The Stock Is Much Cheaper",
-      "url": "https://seekingalpha.com/article/4978625-fabrinet-growth-is-increasing-and-the-stock-is-much-cheaper?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "EU slaps TikTok with record €1.91 billion fine over 'addictive design'",
-      "url": "https://www.lemonde.fr/en/pixels/article/2026/12/17/eu-slaps-tiktok-with-record-1-91-billion-fine-over-addictive-design_6806263_13.html",
+      "title": "France advances European nuclear deterrence strategy in 'Poker' exercise with Germany",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/17/france-advances-european-nuclear-deterrence-strategy-in-poker-exercise-with-germany_6806627_4.html",
       "source": "Le Monde EN",
       "translated": false,
       "category": "mundo",
@@ -408,11 +273,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "PM Burnham unveils 10-year plan to 'power up' Britain",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/17/pm-burnham-unveils-10-year-plan-to-power-up-britain_6806230_4.html",
+      "title": "US Congress overrides Trump's Epstein veto after Senate approval",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/17/us-congress-overrides-trump-s-epstein-veto-after-senate-approval_6806560_4.html",
       "source": "Le Monde EN",
       "translated": false,
       "category": "mundo",
@@ -423,11 +288,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "EU anti-graft prosecutors search Madrid office of Spanish far-right party Vox",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/17/eu-anti-graft-prosecutors-search-madrid-office-of-spanish-far-right-party-vox_6806198_4.html",
+      "title": "'Riyadh is safe, otherwise I wouldn't be here': Despite Houthi threat, life goes on in Saudi capital",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/17/riyadh-is-safe-otherwise-i-wouldn-t-be-here-despite-houthi-threat-life-goes-on-in-saudi-capital_6806527_4.html",
       "source": "Le Monde EN",
       "translated": false,
       "category": "mundo",
@@ -438,14 +303,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Cybersecurity leaders are not alright",
-      "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
-      "source": "TechCrunch",
+      "title": "Volkswagen's Reinvention As A Digital Automaker Will Be Long, Costly And Uncertain",
+      "url": "https://seekingalpha.com/article/4978780-volkswagen-reinvention-as-digital-automaker-will-be-long-costly-uncertain?source=feed_all_articles",
+      "source": "Seeking Alpha",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portfolio",
       "summary": "",
       "why": "",
       "impact": "",
@@ -453,14 +318,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch",
+      "title": "QQQI: More Upside Than Investors Expect In 2027",
+      "url": "https://seekingalpha.com/article/4978777-qqqi-more-upside-than-investors-expect-in-2027?source=feed_all_articles",
+      "source": "Seeking Alpha",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portfolio",
       "summary": "",
       "why": "",
       "impact": "",
@@ -468,14 +333,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "source": "TechCrunch",
+      "title": "Buy The 10-Year U.S. Treasury Now, Thank Me Later",
+      "url": "https://seekingalpha.com/article/4978769-buy-10-year-us-treasury-now-thank-me-later?source=feed_all_articles",
+      "source": "Seeking Alpha",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portfolio",
       "summary": "",
       "why": "",
       "impact": "",
@@ -483,52 +348,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Lagarde explica nova subida dos juros. Acompanhe em direto aqui",
-      "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/20261217-133714-lagarde-explica-nova-subida-dos-juros-acompanhe-em-direto-aqui",
-      "source": "Jornal de Negócios",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "\"É embaraçoso\". Congressista democrata pede a Trump que deixe de adormecer na cimeira do G20",
-      "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/e-embaracoso-congressista-democrata-pede-a-trump-que-deixe-de-adormecer-na-cimeira-do-g20",
-      "source": "Jornal de Negócios",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "BCE mais pessimista espera inflação nos 3,1% este ano e no próximo",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/bce-mais-pessimista-espera-inflacao-nos-3-1-este-ano-e-no-proximo",
-      "source": "Jornal de Negócios",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "AI will redraw the boundaries of companies",
@@ -543,7 +363,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "Indians are borrowing against their family gold",
@@ -558,7 +378,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "How the Grinch stole China’s consumer spending",
@@ -573,14 +393,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge",
+      "title": "Com críticas à “inacção” do Governo, Mariana Leitão lamenta “mais um ano perdido”",
+      "url": "https://www.publico.pt/2026/12/17/politica/noticia/criticas-inaccao-governo-mariana-leitao-lamenta-ano-perdido-2198723",
+      "source": "Público",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portugal",
       "summary": "",
       "why": "",
       "impact": "",
@@ -588,14 +408,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "source": "The Verge",
+      "title": "Tomar o pequeno-almoço num hotel de luxo sem pernoitar? É no Morning Club",
+      "url": "https://www.publico.pt/2026/12/17/fugas/noticia/tomar-pequenoalmoco-hotel-luxo-pernoitar-morning-club-2198527",
+      "source": "Público",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portugal",
       "summary": "",
       "why": "",
       "impact": "",
@@ -603,14 +423,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "source": "The Verge",
+      "title": "Governo quer proibir publicidade a jogo <em>online </em>nos transportes e com figuras públicas",
+      "url": "https://www.publico.pt/2026/12/17/politica/noticia/governo-quer-proibir-publicidade-jogo-online-transportes-figuras-publicas-2198706",
+      "source": "Público",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portugal",
       "summary": "",
       "why": "",
       "impact": "",
@@ -618,11 +438,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
       "source": "Wired",
       "translated": false,
       "category": "tecnologia",
@@ -633,11 +453,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
-      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
       "source": "Wired",
       "translated": false,
       "category": "tecnologia",
@@ -648,11 +468,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
       "source": "Wired",
       "translated": false,
       "category": "tecnologia",
@@ -663,11 +483,236 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
+      "title": "Consórcio testa tecnologia para transformar biogás em metano",
+      "url": "https://eco.sapo.pt/2026/12/17/consorcio-de-investigacao-testa-tecnologia-para-transformar-biogas-em-metano/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Beyond Vision selecionada para programa francês de drones",
+      "url": "https://eco.sapo.pt/2026/12/17/portuguesa-beyond-vision-selecionada-para-programa-frances-de-drones/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Shortlist: Relógios de coleção, vinhos raros e novos destino",
+      "url": "https://eco.sapo.pt/2026/12/17/shortlist-uma-obra-prima-da-relojoaria-moscateis-de-sete-decadas-e-novos-caminhos-a-mesa/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "source": "TechCrunch",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Os números do EuroDreams",
+      "url": "https://www.dn.pt/sociedade/os-nmeros-do-eurodreams-99",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Governo da Madeira aprova aumento do salário mínimo regional para 1.050 euros em 2027",
+      "url": "https://www.dn.pt/pol%C3%ADtica/governo-da-madeira-aprova-aumento-do-salrio-mnimo-regional-para-1050-euros-em-2027",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Jogo online. Restrições à publicidade propostas para a semana e regime jurídico revisto em janeiro",
+      "url": "https://www.dn.pt/pol%C3%ADtica/jogo-online-restries-publicidade-propostas-para-a-semana-e-regime-jurdico-revisto-em-janeiro",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "source": "The Verge",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "source": "The Verge",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "source": "The Verge",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "How many jobs are creatives losing to AI? This group wants to find out",
+      "url": "https://www.fastcompany.com/91659186/ai-labor-information-act",
+      "source": "Fast Company",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Will Amazon ‘add up to $5 per order’? What to know about NYC delivery vote today—and Amazon’s campaign against it",
+      "url": "https://www.fastcompany.com/91660029/amazon-nyc-delivery-bill-vote-today-adding-5-per-order-what-to-know",
+      "source": "Fast Company",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Oracle’s $300 billion OpenAI deal is at the heart of its risky AI bet",
+      "url": "https://www.fastcompany.com/91660131/oracles-300-billion-openai-deal-is-at-the-heart-of-its-risky-ai-bet",
+      "source": "Fast Company",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -678,11 +723,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
+      "title": "ETFs Just Had Their Biggest Year Ever",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -693,11 +738,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Outgoing Ukraine Central Banker Says He Was Pressured to Quit",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
+      "title": "Yardeni Sees Bull Market Continuing Into 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -708,7 +753,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "Four Habits of Tech-Savvy Leaders",
@@ -723,7 +768,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "The Trouble With Continuous Personal Growth",
@@ -738,7 +783,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
       "title": "Designing Customization Journeys to Build More Valuable Customer Relationships",
@@ -753,56 +798,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Checkers closed more stores in 2026: See a list of doomed locations from franchisee that filed for bankruptcy",
-      "url": "https://www.fastcompany.com/91657087/checkers-closing-stores-2026-list-of-locations-franchise-bankruptcy",
-      "source": "Fast Company",
-      "translated": false,
-      "category": "carreira",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Why 2027’s AI economy will run on university-trained skills",
-      "url": "https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills",
-      "source": "Fast Company",
-      "translated": false,
-      "category": "carreira",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "‘You’re fired as a Service’: Companies can now outsource firing you, and the internet isn’t happy",
-      "url": "https://www.fastcompany.com/91659496/youre-fired-as-a-service-companies-can-now-outsource-firing-you-and-the-internet-isnt-happy",
-      "source": "Fast Company",
-      "translated": false,
-      "category": "carreira",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Bruxelas quer recuperar materiais de 700 milhões de telemóveis parados e poupar 3,8 mil milhões de euros às empresas",
-      "url": "https://tek.sapo.pt/mobile/equipamentos/artigos/bruxelas-quer-recuperar-materiais-de-700-milhoes-de-telemoveis-parados-e-poupar-38-mil-milhoes-de-euros-as-empresas/",
+      "title": "Summary: a app de IA que grava a reunião e entrega-lhe as notas feitas",
+      "url": "https://tek.sapo.pt/mobile/apps/artigos/summary-a-app-de-ia-que-grava-a-reuniao-e-entrega-lhe-as-notas-feitas/",
       "source": "SAPO Tek",
       "translated": false,
       "category": "tecnologia",
@@ -813,11 +813,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "TikTok multado em 1,91 mil milhões de euros na Europa por design viciante. Terá scroll infinito os dias contados?",
-      "url": "https://tek.sapo.pt/mobile/apps/artigos/tiktok-multado-em-191-mil-milhoes-de-euros-na-europa-por-design-viciante-tera-scroll-infinito-os-dias-contados/",
+      "title": "Adotar a IA é uma coisa, monetizá-la é outra",
+      "url": "https://tek.sapo.pt/opiniao/artigos/adotar-a-ia-e-uma-coisa-monetiza-la-e-outra/",
       "source": "SAPO Tek",
       "translated": false,
       "category": "tecnologia",
@@ -828,11 +828,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Smartphones Pro Max dão corpo à moda das objetivas acopláveis para levar o zoom mais longe",
-      "url": "https://tek.sapo.pt/mobile/equipamentos/artigos/smartphones-pro-max-dao-corpo-a-moda-das-objetivas-acoplaveis-para-levar-o-zoom-mais-longe/",
+      "title": "O melhor guia de prendas para gamers: 10 ideias para todos os orçamentos",
+      "url": "https://tek.sapo.pt/noticias/computadores/artigos/o-melhor-guia-de-prendas-para-gamers-10-ideias-para-todos-os-orcamentos/",
       "source": "SAPO Tek",
       "translated": false,
       "category": "tecnologia",
@@ -843,56 +843,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Lagarde explica aumento dos juros do BCE. Veja em direto",
-      "url": "https://eco.sapo.pt/2026/12/17/christine-lagarde-explica-aumento-dos-juros-do-bce-veja-em-direto/",
-      "source": "Eco",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Seguro pede unidade no Natal e convergência na saúde",
-      "url": "https://eco.sapo.pt/2026/12/17/seguro-pede-unidade-no-natal-e-convergencia-na-saude/",
-      "source": "Eco",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "Concorrência espanhola aprova operador criado pela Lactogal",
-      "url": "https://eco.sapo.pt/2026/12/17/concorrencia-espanhola-aprova-operador-criado-pela-lactogal-e-galega-clun/",
-      "source": "Eco",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
-    },
-    {
-      "title": "ECB raises interest rates a quarter point to 2.75%",
-      "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+      "title": "New York passes bill targeting Amazon delivery model",
+      "url": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
       "source": "Financial Times",
       "translated": false,
       "category": "economia",
@@ -903,11 +858,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Lutnick to be grilled by US lawmakers about Nvidia chip scandal",
-      "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
       "source": "Financial Times",
       "translated": false,
       "category": "economia",
@@ -918,11 +873,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
     },
     {
-      "title": "Bank of England holds rates steady at 4%",
-      "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+      "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
+      "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
       "source": "Financial Times",
       "translated": false,
       "category": "economia",
@@ -933,14 +888,59 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-17T13:58:20.312648+00:00"
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "How Large Companies Can Reinvigorate Growth and Value Creation",
+      "url": "/2026/12/how-large-companies-can-reinvigorate-growth-and-value-creation",
+      "source": "HBR",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "Nvidia’s Governance Crisis Is a Warning for Boards",
+      "url": "/2026/12/nvidias-governance-crisis-is-a-warning-for-boards",
+      "source": "HBR",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
+    },
+    {
+      "title": "AI Is Rewriting the Economics of Fraud",
+      "url": "/2026/12/ai-is-rewriting-the-economics-of-fraud",
+      "source": "HBR",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-17T21:46:55.132914+00:00"
     }
   ],
   "categories": {
     "breaking": [
       {
-        "title": "What's in the prime minister's 10-year plan?",
-        "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+        "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -951,11 +951,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Flu warning ahead of Christmas parties",
-        "url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+        "title": "Medics viewed tiger attack victim's body without permission, inquest told",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -966,11 +966,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
-        "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+        "title": "Watch: Plans to abolish the House of Lords prompts Palace statement",
+        "url": "https://www.bbc.co.uk/news/videos/c6rrggn0g2kwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -981,55 +981,10 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       }
     ],
     "portugal": [
-      {
-        "title": "Projeto luso-brasileiro Frevo ganha mais um estrela Michelin em Nova York",
-        "url": "https://www.publico.pt/2026/12/17/publico-brasil/noticia/projeto-lusobrasileiro-frevo-ganha-estrela-michelin-nova-york-2198492",
-        "source": "Público",
-        "translated": false,
-        "category": "portugal",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "Conselho Nacional de Educação propõe que seja feito “um ensaio geral nacional” da classificação digital dos exames",
-        "url": "https://www.publico.pt/2026/12/17/sociedade/noticia/conselho-nacional-educacao-propoe-ensaio-geral-nacional-classificacao-digital-exames-2198638",
-        "source": "Público",
-        "translated": false,
-        "category": "portugal",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "Falhas na classificação digital dos exames mostraram “risco de a fazer depressa e sem a preparação necessária”",
-        "url": "https://www.publico.pt/2026/12/17/sociedade/noticia/falhas-classificacao-digital-exames-mostraram-risco-depressa-preparacao-necessaria-2198617",
-        "source": "Público",
-        "translated": false,
-        "category": "portugal",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
       {
         "title": "Grande Entrevista - Sinfonia",
         "url": "http://observador21.blogspot.com/2010/03/grande-entrevista-sinfonia.html",
@@ -1043,7 +998,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
         "title": "Curtas: Arbitragem I",
@@ -1058,7 +1013,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
         "title": "Curtas: Vitor Constâncio II",
@@ -1073,11 +1028,56 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Lagarde explica aumento dos juros do BCE. Veja em direto",
-        "url": "https://eco.sapo.pt/2026/12/17/christine-lagarde-explica-aumento-dos-juros-do-bce-veja-em-direto/",
+        "title": "Com críticas à “inacção” do Governo, Mariana Leitão lamenta “mais um ano perdido”",
+        "url": "https://www.publico.pt/2026/12/17/politica/noticia/criticas-inaccao-governo-mariana-leitao-lamenta-ano-perdido-2198723",
+        "source": "Público",
+        "translated": false,
+        "category": "portugal",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Tomar o pequeno-almoço num hotel de luxo sem pernoitar? É no Morning Club",
+        "url": "https://www.publico.pt/2026/12/17/fugas/noticia/tomar-pequenoalmoco-hotel-luxo-pernoitar-morning-club-2198527",
+        "source": "Público",
+        "translated": false,
+        "category": "portugal",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Governo quer proibir publicidade a jogo <em>online </em>nos transportes e com figuras públicas",
+        "url": "https://www.publico.pt/2026/12/17/politica/noticia/governo-quer-proibir-publicidade-jogo-online-transportes-figuras-publicas-2198706",
+        "source": "Público",
+        "translated": false,
+        "category": "portugal",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Consórcio testa tecnologia para transformar biogás em metano",
+        "url": "https://eco.sapo.pt/2026/12/17/consorcio-de-investigacao-testa-tecnologia-para-transformar-biogas-em-metano/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1088,11 +1088,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Seguro pede unidade no Natal e convergência na saúde",
-        "url": "https://eco.sapo.pt/2026/12/17/seguro-pede-unidade-no-natal-e-convergencia-na-saude/",
+        "title": "Beyond Vision selecionada para programa francês de drones",
+        "url": "https://eco.sapo.pt/2026/12/17/portuguesa-beyond-vision-selecionada-para-programa-frances-de-drones/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1103,11 +1103,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Concorrência espanhola aprova operador criado pela Lactogal",
-        "url": "https://eco.sapo.pt/2026/12/17/concorrencia-espanhola-aprova-operador-criado-pela-lactogal-e-galega-clun/",
+        "title": "Shortlist: Relógios de coleção, vinhos raros e novos destino",
+        "url": "https://eco.sapo.pt/2026/12/17/shortlist-uma-obra-prima-da-relojoaria-moscateis-de-sete-decadas-e-novos-caminhos-a-mesa/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1118,14 +1118,14 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       }
     ],
     "mundo": [
       {
-        "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-        "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-        "source": "Al Jazeera",
+        "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+        "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+        "source": "The Guardian",
         "translated": false,
         "category": "mundo",
         "summary": "",
@@ -1135,40 +1135,10 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
-        "source": "Al Jazeera",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "A Model Predator",
-        "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-        "source": "Al Jazeera",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+        "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
         "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
         "source": "The Guardian",
         "translated": false,
@@ -1180,11 +1150,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-        "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+        "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+        "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
         "source": "The Guardian",
         "translated": false,
         "category": "mundo",
@@ -1195,26 +1165,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-        "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-        "source": "The Guardian",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "Coreia do Sul: Santa e Rudolph animam Natal subaquático no aquário de Seul",
-        "url": "https://pt.euronews.com/video/2026/12/17/coreia-do-sul-santa-e-rudolph-animam-natal-subaquatico-no-aquario-de-seul",
+        "title": "Tanzânia: inundações submergem bairros de Dar es Salaam e fazem cinco mortos",
+        "url": "https://pt.euronews.com/video/2026/12/17/tanzania-inundacoes-submergem-bairros-de-dar-es-salaam-e-fazem-cinco-mortos",
         "source": "Euronews PT",
         "translated": false,
         "category": "mundo",
@@ -1225,11 +1180,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Notícias do dia | 17 de dezembro 2026 - Tarde",
-        "url": "https://pt.euronews.com/video/2026/12/17/noticias-do-dia-17-de-dezembro-2026-tarde",
+        "title": "Estados Unidos: secretário do Comércio prevê acusação iminente de Alice Huang",
+        "url": "https://pt.euronews.com/2026/12/17/estados-unidos-secretario-do-comercio-preve-acusacao-iminente-de-alice-huang",
         "source": "Euronews PT",
         "translated": false,
         "category": "mundo",
@@ -1240,11 +1195,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Rússia introduz aulas de “educação tradicional” para centenas de raparigas",
-        "url": "https://pt.euronews.com/2026/12/17/russia-introduz-aulas-de-educacao-tradicional-para-centenas-de-raparigas",
+        "title": "Notícias do dia | 17 de dezembro 2026 - Noite",
+        "url": "https://pt.euronews.com/video/2026/12/17/noticias-do-dia-17-de-dezembro-2026-noite",
         "source": "Euronews PT",
         "translated": false,
         "category": "mundo",
@@ -1255,12 +1210,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "EU hits TikTok with record fine over addictive design",
-        "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
+        "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+        "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+        "source": "Al Jazeera",
         "translated": false,
         "category": "mundo",
         "summary": "",
@@ -1270,12 +1225,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "UK PM Andy Burnham vows to abolish the House of Lords",
-        "url": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
+        "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+        "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+        "source": "Al Jazeera",
         "translated": false,
         "category": "mundo",
         "summary": "",
@@ -1285,12 +1240,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "France honors Holocaust survivor, amid row over far-right attendees",
-        "url": "https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
+        "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+        "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+        "source": "Al Jazeera",
         "translated": false,
         "category": "mundo",
         "summary": "",
@@ -1300,11 +1255,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "EU slaps TikTok with record €1.91 billion fine over 'addictive design'",
-        "url": "https://www.lemonde.fr/en/pixels/article/2026/12/17/eu-slaps-tiktok-with-record-1-91-billion-fine-over-addictive-design_6806263_13.html",
+        "title": "France advances European nuclear deterrence strategy in 'Poker' exercise with Germany",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/17/france-advances-european-nuclear-deterrence-strategy-in-poker-exercise-with-germany_6806627_4.html",
         "source": "Le Monde EN",
         "translated": false,
         "category": "mundo",
@@ -1315,11 +1270,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "PM Burnham unveils 10-year plan to 'power up' Britain",
-        "url": "https://www.lemonde.fr/en/international/article/2026/12/17/pm-burnham-unveils-10-year-plan-to-power-up-britain_6806230_4.html",
+        "title": "US Congress overrides Trump's Epstein veto after Senate approval",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/17/us-congress-overrides-trump-s-epstein-veto-after-senate-approval_6806560_4.html",
         "source": "Le Monde EN",
         "translated": false,
         "category": "mundo",
@@ -1330,11 +1285,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "EU anti-graft prosecutors search Madrid office of Spanish far-right party Vox",
-        "url": "https://www.lemonde.fr/en/international/article/2026/12/17/eu-anti-graft-prosecutors-search-madrid-office-of-spanish-far-right-party-vox_6806198_4.html",
+        "title": "'Riyadh is safe, otherwise I wouldn't be here': Despite Houthi threat, life goes on in Saudi capital",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/17/riyadh-is-safe-otherwise-i-wouldn-t-be-here-despite-houthi-threat-life-goes-on-in-saudi-capital_6806527_4.html",
         "source": "Le Monde EN",
         "translated": false,
         "category": "mundo",
@@ -1345,55 +1300,10 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       }
     ],
     "economia": [
-      {
-        "title": "Lagarde explica nova subida dos juros. Acompanhe em direto aqui",
-        "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/20261217-133714-lagarde-explica-nova-subida-dos-juros-acompanhe-em-direto-aqui",
-        "source": "Jornal de Negócios",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "\"É embaraçoso\". Congressista democrata pede a Trump que deixe de adormecer na cimeira do G20",
-        "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/e-embaracoso-congressista-democrata-pede-a-trump-que-deixe-de-adormecer-na-cimeira-do-g20",
-        "source": "Jornal de Negócios",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "BCE mais pessimista espera inflação nos 3,1% este ano e no próximo",
-        "url": "https://www.jornaldenegocios.pt/economia/detalhe/bce-mais-pessimista-espera-inflacao-nos-3-1-este-ano-e-no-proximo",
-        "source": "Jornal de Negócios",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
       {
         "title": "AI will redraw the boundaries of companies",
         "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
@@ -1407,7 +1317,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
         "title": "Indians are borrowing against their family gold",
@@ -1422,7 +1332,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
         "title": "How the Grinch stole China’s consumer spending",
@@ -1437,11 +1347,56 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
+        "title": "Os números do EuroDreams",
+        "url": "https://www.dn.pt/sociedade/os-nmeros-do-eurodreams-99",
+        "source": "Dinheiro Vivo",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Governo da Madeira aprova aumento do salário mínimo regional para 1.050 euros em 2027",
+        "url": "https://www.dn.pt/pol%C3%ADtica/governo-da-madeira-aprova-aumento-do-salrio-mnimo-regional-para-1050-euros-em-2027",
+        "source": "Dinheiro Vivo",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Jogo online. Restrições à publicidade propostas para a semana e regime jurídico revisto em janeiro",
+        "url": "https://www.dn.pt/pol%C3%ADtica/jogo-online-restries-publicidade-propostas-para-a-semana-e-regime-jurdico-revisto-em-janeiro",
+        "source": "Dinheiro Vivo",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1452,11 +1407,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
+        "title": "ETFs Just Had Their Biggest Year Ever",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1467,11 +1422,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Outgoing Ukraine Central Banker Says He Was Pressured to Quit",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
+        "title": "Yardeni Sees Bull Market Continuing Into 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1482,11 +1437,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "ECB raises interest rates a quarter point to 2.75%",
-        "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+        "title": "New York passes bill targeting Amazon delivery model",
+        "url": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
         "source": "Financial Times",
         "translated": false,
         "category": "economia",
@@ -1497,11 +1452,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Lutnick to be grilled by US lawmakers about Nvidia chip scandal",
-        "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+        "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+        "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
         "source": "Financial Times",
         "translated": false,
         "category": "economia",
@@ -1512,11 +1467,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Bank of England holds rates steady at 4%",
-        "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+        "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
+        "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
         "source": "Financial Times",
         "translated": false,
         "category": "economia",
@@ -1527,13 +1482,13 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       }
     ],
     "portfolio": [
       {
-        "title": "Undercovered Dozen: Google, Alexandria Real Estate, ServiceNow And More",
-        "url": "https://seekingalpha.com/article/4978627-undercovered-stocks-google-alexandria-real-estate-servicenow-and-more?source=feed_all_articles",
+        "title": "Volkswagen's Reinvention As A Digital Automaker Will Be Long, Costly And Uncertain",
+        "url": "https://seekingalpha.com/article/4978780-volkswagen-reinvention-as-digital-automaker-will-be-long-costly-uncertain?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1544,11 +1499,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Redwire: The Record Backlog Still Has To Turn Into Cash",
-        "url": "https://seekingalpha.com/article/4978626-redwire-the-record-backlog-still-has-to-turn-into-cash?source=feed_all_articles",
+        "title": "QQQI: More Upside Than Investors Expect In 2027",
+        "url": "https://seekingalpha.com/article/4978777-qqqi-more-upside-than-investors-expect-in-2027?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1559,11 +1514,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Fabrinet: Growth Is Increasing And The Stock Is Much Cheaper",
-        "url": "https://seekingalpha.com/article/4978625-fabrinet-growth-is-increasing-and-the-stock-is-much-cheaper?source=feed_all_articles",
+        "title": "Buy The 10-Year U.S. Treasury Now, Thank Me Later",
+        "url": "https://seekingalpha.com/article/4978769-buy-10-year-us-treasury-now-thank-me-later?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1574,103 +1529,13 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       }
     ],
     "tecnologia": [
       {
-        "title": "Cybersecurity leaders are not alright",
-        "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
-        "source": "TechCrunch",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "How Higgsfield built a fast-growing business around AI video",
-        "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-        "source": "TechCrunch",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-        "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-        "source": "TechCrunch",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-        "source": "The Verge",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-        "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-        "source": "The Verge",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-        "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-        "source": "The Verge",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
-      },
-      {
-        "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-        "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+        "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+        "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
         "source": "Wired",
         "translated": false,
         "category": "tecnologia",
@@ -1681,11 +1546,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
-        "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+        "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+        "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
         "source": "Wired",
         "translated": false,
         "category": "tecnologia",
@@ -1696,11 +1561,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-        "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+        "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+        "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
         "source": "Wired",
         "translated": false,
         "category": "tecnologia",
@@ -1711,11 +1576,101 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Bruxelas quer recuperar materiais de 700 milhões de telemóveis parados e poupar 3,8 mil milhões de euros às empresas",
-        "url": "https://tek.sapo.pt/mobile/equipamentos/artigos/bruxelas-quer-recuperar-materiais-de-700-milhoes-de-telemoveis-parados-e-poupar-38-mil-milhoes-de-euros-as-empresas/",
+        "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+        "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+        "source": "TechCrunch",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+        "source": "TechCrunch",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+        "source": "TechCrunch",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "I’ve tested many Switch 2 controllers, and these are the best",
+        "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+        "source": "The Verge",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+        "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+        "source": "The Verge",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+        "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+        "source": "The Verge",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Summary: a app de IA que grava a reunião e entrega-lhe as notas feitas",
+        "url": "https://tek.sapo.pt/mobile/apps/artigos/summary-a-app-de-ia-que-grava-a-reuniao-e-entrega-lhe-as-notas-feitas/",
         "source": "SAPO Tek",
         "translated": false,
         "category": "tecnologia",
@@ -1726,11 +1681,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "TikTok multado em 1,91 mil milhões de euros na Europa por design viciante. Terá scroll infinito os dias contados?",
-        "url": "https://tek.sapo.pt/mobile/apps/artigos/tiktok-multado-em-191-mil-milhoes-de-euros-na-europa-por-design-viciante-tera-scroll-infinito-os-dias-contados/",
+        "title": "Adotar a IA é uma coisa, monetizá-la é outra",
+        "url": "https://tek.sapo.pt/opiniao/artigos/adotar-a-ia-e-uma-coisa-monetiza-la-e-outra/",
         "source": "SAPO Tek",
         "translated": false,
         "category": "tecnologia",
@@ -1741,11 +1696,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Smartphones Pro Max dão corpo à moda das objetivas acopláveis para levar o zoom mais longe",
-        "url": "https://tek.sapo.pt/mobile/equipamentos/artigos/smartphones-pro-max-dao-corpo-a-moda-das-objetivas-acoplaveis-para-levar-o-zoom-mais-longe/",
+        "title": "O melhor guia de prendas para gamers: 10 ideias para todos os orçamentos",
+        "url": "https://tek.sapo.pt/noticias/computadores/artigos/o-melhor-guia-de-prendas-para-gamers-10-ideias-para-todos-os-orcamentos/",
         "source": "SAPO Tek",
         "translated": false,
         "category": "tecnologia",
@@ -1756,10 +1711,55 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       }
     ],
     "carreira": [
+      {
+        "title": "How many jobs are creatives losing to AI? This group wants to find out",
+        "url": "https://www.fastcompany.com/91659186/ai-labor-information-act",
+        "source": "Fast Company",
+        "translated": false,
+        "category": "carreira",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Will Amazon ‘add up to $5 per order’? What to know about NYC delivery vote today—and Amazon’s campaign against it",
+        "url": "https://www.fastcompany.com/91660029/amazon-nyc-delivery-bill-vote-today-adding-5-per-order-what-to-know",
+        "source": "Fast Company",
+        "translated": false,
+        "category": "carreira",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
+      {
+        "title": "Oracle’s $300 billion OpenAI deal is at the heart of its risky AI bet",
+        "url": "https://www.fastcompany.com/91660131/oracles-300-billion-openai-deal-is-at-the-heart-of-its-risky-ai-bet",
+        "source": "Fast Company",
+        "translated": false,
+        "category": "carreira",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-17T21:46:55.132914+00:00"
+      },
       {
         "title": "Four Habits of Tech-Savvy Leaders",
         "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
@@ -1773,7 +1773,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
         "title": "The Trouble With Continuous Personal Growth",
@@ -1788,7 +1788,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
         "title": "Designing Customization Journeys to Build More Valuable Customer Relationships",
@@ -1803,12 +1803,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Checkers closed more stores in 2026: See a list of doomed locations from franchisee that filed for bankruptcy",
-        "url": "https://www.fastcompany.com/91657087/checkers-closing-stores-2026-list-of-locations-franchise-bankruptcy",
-        "source": "Fast Company",
+        "title": "How Large Companies Can Reinvigorate Growth and Value Creation",
+        "url": "/2026/12/how-large-companies-can-reinvigorate-growth-and-value-creation",
+        "source": "HBR",
         "translated": false,
         "category": "carreira",
         "summary": "",
@@ -1818,12 +1818,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "Why 2027’s AI economy will run on university-trained skills",
-        "url": "https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills",
-        "source": "Fast Company",
+        "title": "Nvidia’s Governance Crisis Is a Warning for Boards",
+        "url": "/2026/12/nvidias-governance-crisis-is-a-warning-for-boards",
+        "source": "HBR",
         "translated": false,
         "category": "carreira",
         "summary": "",
@@ -1833,12 +1833,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       },
       {
-        "title": "‘You’re fired as a Service’: Companies can now outsource firing you, and the internet isn’t happy",
-        "url": "https://www.fastcompany.com/91659496/youre-fired-as-a-service-companies-can-now-outsource-firing-you-and-the-internet-isnt-happy",
-        "source": "Fast Company",
+        "title": "AI Is Rewriting the Economics of Fraud",
+        "url": "/2026/12/ai-is-rewriting-the-economics-of-fraud",
+        "source": "HBR",
         "translated": false,
         "category": "carreira",
         "summary": "",
@@ -1848,7 +1848,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-17T13:58:20.312648+00:00"
+        "date": "2026-12-17T21:46:55.132914+00:00"
       }
     ],
     "recomendacao": []
@@ -1862,66 +1862,59 @@
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 326.57,
-      "change_pct": -0.34,
-      "up": false
+      "price": 328.73,
+      "change_pct": 0.66,
+      "up": true
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 422.29,
-      "change_pct": 0.0,
-      "up": true
-    },
-    {
-      "symbol": "NVDA",
-      "label": "NVIDIA",
-      "price": 123.28,
-      "change_pct": 3.41,
+      "price": 439.2,
+      "change_pct": 4.0,
       "up": true
     },
     {
       "symbol": "TSLA",
       "label": "Tesla",
-      "price": 363.56,
-      "change_pct": -0.72,
-      "up": false
+      "price": 376.03,
+      "change_pct": 3.43,
+      "up": true
     },
     {
       "symbol": "AMZN",
       "label": "Amazon",
-      "price": 250.29,
-      "change_pct": -0.23,
-      "up": false
+      "price": 259.43,
+      "change_pct": 3.65,
+      "up": true
     },
     {
       "symbol": "EURUSD=X",
       "label": "EUR/USD",
       "price": 1.07,
-      "change_pct": -0.5,
+      "change_pct": -0.3,
       "up": false
     },
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": 45523.82,
-      "change_pct": 3.49,
+      "price": 45929.16,
+      "change_pct": 4.41,
       "up": true
     },
     {
       "symbol": "GC=F",
       "label": "Ouro",
-      "price": 3696.6,
-      "change_pct": 1.59,
+      "price": 3715.4,
+      "change_pct": 2.11,
       "up": true
     }
   ],
   "portfolio_analysis": {
-    "total_change_pct": 0.84,
+    "total_change_pct": 2.57,
     "sentiment": "positivo",
-    "what_happened": "Mercado em alta: Microsoft, NVIDIA, Bitcoin sobem; Apple, Tesla, Amazon descem.",
-    "what_to_do": "Manter posições.",
-    "risks": "Volatilidade normal.",
+    "what_happened": "Mercado em alta: Apple, Microsoft, Tesla sobem; EUR/USD descem.",
+    "what_to_do": "Rever exposição a activos voláteis.",
+    "risks": "Alta volatilidade.",
     "tips": [
       {
         "risk": "baixo",
