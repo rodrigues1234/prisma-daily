@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T16:38:45.833150+00:00",
-  "run_id": "2026-12-21-16h",
+  "updated_at": "2026-12-22T00:03:14.621355+00:00",
+  "run_id": "2026-12-22-00h",
   "version": 6,
   "sources": [
     "Al Jazeera",
@@ -36,6 +36,51 @@
   "gemini_alert": "O serviço de IA não respondeu neste run. Os artigos são mostrados sem tradução ou análise, categorizados automaticamente por fonte.",
   "articles": [
     {
+      "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Who is Saddam Haftar, the new military commander of east Libya?",
+      "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+      "source": "Al Jazeera",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Iraq condemns drone strike amid suspicion of assassination",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+      "source": "Al Jazeera",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
       "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
       "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
       "source": "The Guardian",
@@ -48,7 +93,22 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "source": "The Guardian",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
@@ -63,12 +123,12 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Storm Diane batters Spain with 20-metre waves",
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "source": "The Guardian",
+      "title": "Macron visita Líbano para apoiar tropas francesas e a estabilidade regional",
+      "url": "https://pt.euronews.com/2026/12/21/macron-visita-libano-para-apoiar-tropas-francesas-e-a-estabilidade-regional",
+      "source": "Euronews PT",
       "translated": false,
       "category": "mundo",
       "summary": "",
@@ -78,12 +138,12 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Two teenagers held over alleged terror plot against France's radical-left party",
-      "url": "https://www.lemonde.fr/en/france/article/2026/12/21/two-teenagers-held-over-alleged-terror-plot-against-france-s-radical-left-party_6809761_7.html",
-      "source": "Le Monde EN",
+      "title": "Notícias do dia | 21 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/21/noticias-do-dia-21-de-dezembro-2026-noite",
+      "source": "Euronews PT",
       "translated": false,
       "category": "mundo",
       "summary": "",
@@ -93,127 +153,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Azerbaijani journalist Natig Javadli, symbol of crackdown on independent media, dies in prison",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/21/azerbaijani-journalist-natig-javadli-symbol-of-crackdown-on-independent-media-dies-in-prison_6809662_4.html",
-      "source": "Le Monde EN",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Mykhailo Fedorov, former Ukrainian defense minister: 'We are living through the last war fought by humans'",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/21/mykhailo-fedorov-former-ukrainian-defense-minister-we-are-living-through-the-last-war-fought-by-humans_6809599_4.html",
-      "source": "Le Monde EN",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "UK man gets life sentence for drugging, raping his wife",
-      "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Why Asia continues to struggle with deadly mining accidents",
-      "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Why are Iran's top universities slipping in the rankings?",
-      "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Serbian police arrest former PM and eight others over corruption",
-      "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
-      "source": "Al Jazeera",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
-      "source": "Al Jazeera",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Is UK PM Andy Burnham on track to end homelessness?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
-      "source": "Al Jazeera",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "Tailândia descobre 240 migrantes em ilhas desabitadas durante investigação de tráfico humano",
@@ -228,86 +168,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "França: piloto Killian Rousseau vence Mundial de corrida de drones em Macau",
-      "url": "https://pt.euronews.com/video/2026/12/21/franca-piloto-killian-rousseau-vence-mundial-de-corrida-de-drones-em-macau",
-      "source": "Euronews PT",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Austrália: povoação de Kingoonya ergue mata-moscas gigante para atrair turistas",
-      "url": "https://pt.euronews.com/video/2026/12/21/australia-povoacao-de-kingoonya-ergue-mata-moscas-gigante-para-atrair-turistas",
-      "source": "Euronews PT",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Watch: Moment Philip Young is sentenced for 'campaign of rape'",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg13ydzleo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Devassa: do caso Epstein à morte de Judite Sousa",
-      "url": "https://www.publico.pt/2026/12/21/culturaipsilon/opiniao/devassa-caso-epstein-morte-judite-sousa-2199043",
+      "title": "Aranda ainda assustou o FC Porto em noite de fúria espanhola",
+      "url": "https://www.publico.pt/2026/12/21/desporto/cronica_de_jogo/aranda-assustou-fc-porto-noite-furia-espanhola-2199125",
       "source": "Público",
       "translated": false,
       "category": "portugal",
@@ -318,11 +183,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Clássico à vista nas meia-finais da Taça de Portugal",
-      "url": "https://www.publico.pt/2026/12/21/desporto/noticia/classico-vista-meiafinais-taca-portugal-2199064",
+      "title": "Hospitais de Portalegre e Elvas com constrangimentos em urgências por falta de médicos",
+      "url": "https://www.publico.pt/2026/12/21/sociedade/noticia/hospitais-portalegre-elvas-constrangimentos-urgencias-falta-medicos-2199122",
       "source": "Público",
       "translated": false,
       "category": "portugal",
@@ -333,11 +198,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Funeral de Judite Sousa marcado para esta terça-feira no Porto",
-      "url": "https://www.publico.pt/2026/12/21/impar/noticia/funeral-judite-sousa-marcado-tercafeira-porto-2199056",
+      "title": "Ministro da Defesa israelita admite ter anulado ordem de ataque de Netanyahu",
+      "url": "https://www.publico.pt/2026/12/21/mundo/noticia/ministro-defesa-israelita-admite-anulado-ordem-ataque-netanyahu-2199124",
       "source": "Público",
       "translated": false,
       "category": "portugal",
@@ -348,52 +213,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Janus Henderson Global Adaptive Capital Allocation Managed Account Q3 2026 Commentary",
-      "url": "https://seekingalpha.com/article/4979440-janus-henderson-global-adaptive-capital-allocation-managed-account-q3-2026-commentary?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Glencore: Better Marketing, Lower Debt, But Limited Upside",
-      "url": "https://seekingalpha.com/article/4979439-glencore-better-marketing-lower-debt-but-limited-upside?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Retirees, Stop Waiting 29 Years For Your Dividend Raise",
-      "url": "https://seekingalpha.com/article/4979438-retirees-stop-waiting-29-years-for-your-dividend-raise?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "Grande Entrevista - Sinfonia",
@@ -408,7 +228,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "Curtas: Arbitragem I",
@@ -423,7 +243,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "Curtas: Vitor Constâncio II",
@@ -438,14 +258,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Montenegro em “sintonia absoluta” com Seguro contra pobreza",
-      "url": "https://eco.sapo.pt/2026/12/21/montenegro-em-sintonia-absoluta-com-seguro-sobre-combate-a-pobreza/",
-      "source": "Eco",
+      "title": "In Spain, the left is reshaping itself around regional identities",
+      "url": "https://www.lemonde.fr/en/opinion/article/2026/12/22/in-spain-the-left-is-reshaping-itself-around-regional-identities_6810124_23.html",
+      "source": "Le Monde EN",
       "translated": false,
-      "category": "portugal",
+      "category": "mundo",
       "summary": "",
       "why": "",
       "impact": "",
@@ -453,14 +273,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Eurofighter. Consórcio entrega proposta para substituir F-16",
-      "url": "https://eco.sapo.pt/2026/12/21/eurofighter-consorcio-da-airbus-entrega-proposta-para-substituir-cacas-f-16/",
-      "source": "Eco",
+      "title": "'Dune: Part Three' release in China in jeopardy over Dalai Lama reference",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/21/dune-part-three-release-in-china-in-jeopardy-over-dalai-lama-reference_6810091_4.html",
+      "source": "Le Monde EN",
       "translated": false,
-      "category": "portugal",
+      "category": "mundo",
       "summary": "",
       "why": "",
       "impact": "",
@@ -468,14 +288,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Para as marcas, o Natal não acaba a 24 de dezembro",
-      "url": "https://eco.sapo.pt/opiniao/para-as-marcas-o-natal-nao-acaba-a-24-de-dezembro/",
-      "source": "Eco",
+      "title": "Macron calls for new international force for southern Lebanon and for Israel to withdraw occupation",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/21/macron-calls-for-new-international-force-for-southern-lebanon_6810058_4.html",
+      "source": "Le Monde EN",
       "translated": false,
-      "category": "portugal",
+      "category": "mundo",
       "summary": "",
       "why": "",
       "impact": "",
@@ -483,14 +303,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-      "source": "TechCrunch",
+      "title": "Oracle: Why I'm Turning Bullish",
+      "url": "https://seekingalpha.com/article/4979538-oracle-why-im-turning-bullish?source=feed_all_articles",
+      "source": "Seeking Alpha",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portfolio",
       "summary": "",
       "why": "",
       "impact": "",
@@ -498,14 +318,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch",
+      "title": "First Industrial Realty Trust: Investment-Grade REIT With Upside Expected In 2027",
+      "url": "https://seekingalpha.com/article/4979537-first-industrial-realty-trust-investment-grade-reit-with-upside-expected-in-2027?source=feed_all_articles",
+      "source": "Seeking Alpha",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portfolio",
       "summary": "",
       "why": "",
       "impact": "",
@@ -513,14 +333,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
+      "title": "SDCL Efficiency Income Trust Plc 2027 Q2 - Results - Earnings Call Presentation",
+      "url": "https://seekingalpha.com/article/4979542-sdcl-efficiency-income-trust-plc-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "source": "Seeking Alpha",
       "translated": false,
-      "category": "tecnologia",
+      "category": "portfolio",
       "summary": "",
       "why": "",
       "impact": "",
@@ -528,142 +348,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Morreu Lance Henriksen, estrela de \"Aliens\", \"O Exterminador do Futuro\" e \"Millennium\"",
-      "url": "https://www.dn.pt/cultura/morreu-lance-henriksen-estrela-de-aliens-o-exterminador-do-futuro-e-millennium",
-      "source": "Dinheiro Vivo",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Roberto Martínez é o novo selecionador dos EUA",
-      "url": "https://www.dn.pt/desporto/roberto-martnez-o-novo-selecionador-dos-eua",
-      "source": "Dinheiro Vivo",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Espanha prolonga descontos nos combustíveis até final de janeiro de 2027",
-      "url": "http://dinheirovivo.dn.pt/economia/espanha-prolonga-descontos-nos-combustveis-at-final-de-janeiro-de-2027",
-      "source": "Dinheiro Vivo",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "source": "Wired",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "source": "Wired",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-      "url": "https://www.wired.com/story/best-smart-chess-boards/",
-      "source": "Wired",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "source": "The Verge",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "source": "The Verge",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "The Verge",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "How private credit toughed out its annus horribilis",
@@ -678,7 +363,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "Which economy did best in 2026?",
@@ -693,7 +378,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "AI will redraw the boundaries of companies",
@@ -708,14 +393,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Wells Fargo has closed dozens of bank branches in 2026: See the list of shuttered locations",
-      "url": "https://www.fastcompany.com/91660894/wells-fargo-closing-branches-2026-list-of-shuttered-bank-locations",
-      "source": "Fast Company",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "translated": false,
-      "category": "carreira",
+      "category": "breaking",
       "summary": "",
       "why": "",
       "impact": "",
@@ -723,14 +408,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "These 10 objects tell you everything you need to know about 2026",
-      "url": "https://www.fastcompany.com/91661225/these-10-objects-tell-you-everything-you-need-to-know-about-2026",
-      "source": "Fast Company",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "translated": false,
-      "category": "carreira",
+      "category": "breaking",
       "summary": "",
       "why": "",
       "impact": "",
@@ -738,14 +423,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "The AI travel revolution: What you need to know",
-      "url": "https://www.fastcompany.com/91661602/the-ai-travel-revolution-what-you-need-to-know",
-      "source": "Fast Company",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "translated": false,
-      "category": "carreira",
+      "category": "breaking",
       "summary": "",
       "why": "",
       "impact": "",
@@ -753,11 +438,281 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "source": "TechCrunch",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "source": "TechCrunch",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Antiga diretora-geral do Fisco é a nova presidente da ADSE",
+      "url": "https://eco.sapo.pt/2026/12/21/antiga-diretora-geral-da-autoridade-tributaria-e-a-nova-presidente-da-adse/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "SATA recebeu quatro propostas firmes pela Azores Airlines",
+      "url": "https://eco.sapo.pt/2026/12/21/dona-da-efacec-entre-as-quatro-candidatas-a-privatizacao-da-azores-airlines/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Ajuste nos tarefeiros para não perder \"centenas de médicos\"",
+      "url": "https://eco.sapo.pt/2026/12/21/governo-aprova-ajuste-ao-regime-dos-tarefeiros-para-nao-perder-centenas-de-medicos/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "source": "The Verge",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "source": "The Verge",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "source": "Wired",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "source": "Wired",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "source": "Wired",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Jensen Huang pede desculpa à equipa da Nvidia após escândalo e diz ter \"falhado\"",
+      "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/jensen-huang-pede-desculpa-a-equipa-da-nvidia-apos-escandalo-e-diz-ter-falhado",
+      "source": "Jornal de Negócios",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Um mundo pior",
+      "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/um-mundo-pior",
+      "source": "Jornal de Negócios",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Governo aprova regime de emergência para lamas das ETAR para vigorar até junho de 2027",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-aprova-regime-de-emergencia-para-lamas-das-etar-para-vigorar-ate-junho-de-2027",
+      "source": "Jornal de Negócios",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "I Liga. FC Porto mantém vantagem em Famalicão antes do dérbi de Lisboa",
+      "url": "https://www.dn.pt/desporto/i-liga-fc-porto-mantm-vantagem-em-famalico-antes-do-drbi-de-lisboa",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "EUA vão enviar mais militares para a Baía de Guantánamo em fase de incerteza sobre Cuba",
+      "url": "https://www.dn.pt/internacional/eua-vo-enviar-mais-militares-para-a-baa-de-guantnamo-em-fase-de-incerteza-sobre-cuba",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "FPF atenta ao debate sobre publicidade a apostas desportivas mas refere “particular relevância no financiamento do desporto\"",
+      "url": "https://www.dn.pt/desporto/fpf-atenta-ao-debate-sobre-publicidade-a-apostas-desportivas-mas-refere-particular-relevncia-no-financiamento-do-desporto",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 22",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -768,11 +723,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "DJ Cedric Gervais on Opening Guest House Aspen",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/dj-cedric-gervais-on-opening-guest-house-aspen-video",
+      "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -783,11 +738,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "The Path for Markets Is Higher in 2027, Says RBC's Calvasina",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-path-for-markets-is-higher-says-rbc-s-calvasina-video",
+      "title": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -798,11 +753,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Presentes tecnológicos de última hora: 20 sugestões que ainda chegam a tempo para oferecer no Natal",
-      "url": "https://tek.sapo.pt/multimedia/artigos/presentes-tecnologicos-de-ultima-hora-20-sugestoes-que-ainda-chegam-a-tempo-para-oferecer-no-natal/",
+      "title": "Quando a IA copia tudo, o valor de uma empresa está no marketing",
+      "url": "https://tek.sapo.pt/opiniao/artigos/quando-a-ia-copia-tudo-o-valor-de-uma-empresa-esta-no-marketing/",
       "source": "SAPO Tek",
       "translated": false,
       "category": "tecnologia",
@@ -813,11 +768,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "É cliente da CGD? O que deve fazer depois do ciberataque que atingiu o Banco?",
-      "url": "https://tek.sapo.pt/noticias/internet/artigos/e-cliente-da-cgd-o-que-deve-fazer-depois-do-ciberataque-que-atingiu-o-banco/",
+      "title": "Como impedir que o Apple CarPlay comece a tocar música automaticamente no carro?",
+      "url": "https://tek.sapo.pt/how-to/artigos/como-impedir-que-o-apple-carplay-comece-a-tocar-musica-automaticamente-no-carro/",
       "source": "SAPO Tek",
       "translated": false,
       "category": "tecnologia",
@@ -828,11 +783,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Plano de resposta a incidentes em grande escala já está publicado em Diário da República",
-      "url": "https://tek.sapo.pt/noticias/computadores/artigos/plano-de-resposta-a-incidentes-em-grande-escala-ja-esta-publicado-em-diario-da-republica/",
+      "title": "CGD notificou Centro de Cibersegurança ontem. Serviços ainda podem demorar dois dias a ser repostos",
+      "url": "https://tek.sapo.pt/noticias/computadores/artigos/cgd-notificou-centro-de-ciberseguranca-ontem-servicos-ainda-podem-demorar-dois-dias-a-ser-repostos/",
       "source": "SAPO Tek",
       "translated": false,
       "category": "tecnologia",
@@ -843,14 +798,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "When Green Means Cheaper, Faster, and Better",
-      "url": "/2026/12/when-green-means-cheaper-faster-and-better",
-      "source": "HBR",
+      "title": "US: House approves restrictions on chip exports",
+      "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
       "translated": false,
-      "category": "carreira",
+      "category": "mundo",
       "summary": "",
       "why": "",
       "impact": "",
@@ -858,14 +813,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "Investment Is Pouring into AI. What Does That Mean for Everyone Else?",
-      "url": "/2026/12/investment-is-pouring-into-ai-what-does-that-mean-for-everyone-else",
-      "source": "HBR",
+      "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+      "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
       "translated": false,
-      "category": "carreira",
+      "category": "mundo",
       "summary": "",
       "why": "",
       "impact": "",
@@ -873,14 +828,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
-      "title": "2026: The Year of Overwork and Overwhelm",
-      "url": "/2026/12/2026-the-year-of-overwork-and-overwhelm",
-      "source": "HBR",
+      "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+      "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
       "translated": false,
-      "category": "carreira",
+      "category": "mundo",
       "summary": "",
       "why": "",
       "impact": "",
@@ -888,7 +843,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "Four Habits of Tech-Savvy Leaders",
@@ -903,7 +858,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "The Trouble With Continuous Personal Growth",
@@ -918,7 +873,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
     },
     {
       "title": "Designing Customization Journeys to Build More Valuable Customer Relationships",
@@ -933,14 +888,59 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2026-12-21T16:38:45.833150+00:00"
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "UN to appoint its first interim leader in more than 60 years",
+      "url": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
+    },
+    {
+      "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+      "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2026-12-22T00:03:14.621355+00:00"
     }
   ],
   "categories": {
     "breaking": [
       {
-        "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-        "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -951,11 +951,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -966,11 +966,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Watch: Moment Philip Young is sentenced for 'campaign of rape'",
-        "url": "https://www.bbc.co.uk/news/videos/cqkgg13ydzleo?at_medium=RSS&at_campaign=rss",
+        "title": "SpaceX successfully catches booster after Starship rocket launch",
+        "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -981,13 +981,13 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       }
     ],
     "portugal": [
       {
-        "title": "Devassa: do caso Epstein à morte de Judite Sousa",
-        "url": "https://www.publico.pt/2026/12/21/culturaipsilon/opiniao/devassa-caso-epstein-morte-judite-sousa-2199043",
+        "title": "Aranda ainda assustou o FC Porto em noite de fúria espanhola",
+        "url": "https://www.publico.pt/2026/12/21/desporto/cronica_de_jogo/aranda-assustou-fc-porto-noite-furia-espanhola-2199125",
         "source": "Público",
         "translated": false,
         "category": "portugal",
@@ -998,11 +998,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Clássico à vista nas meia-finais da Taça de Portugal",
-        "url": "https://www.publico.pt/2026/12/21/desporto/noticia/classico-vista-meiafinais-taca-portugal-2199064",
+        "title": "Hospitais de Portalegre e Elvas com constrangimentos em urgências por falta de médicos",
+        "url": "https://www.publico.pt/2026/12/21/sociedade/noticia/hospitais-portalegre-elvas-constrangimentos-urgencias-falta-medicos-2199122",
         "source": "Público",
         "translated": false,
         "category": "portugal",
@@ -1013,11 +1013,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Funeral de Judite Sousa marcado para esta terça-feira no Porto",
-        "url": "https://www.publico.pt/2026/12/21/impar/noticia/funeral-judite-sousa-marcado-tercafeira-porto-2199056",
+        "title": "Ministro da Defesa israelita admite ter anulado ordem de ataque de Netanyahu",
+        "url": "https://www.publico.pt/2026/12/21/mundo/noticia/ministro-defesa-israelita-admite-anulado-ordem-ataque-netanyahu-2199124",
         "source": "Público",
         "translated": false,
         "category": "portugal",
@@ -1028,7 +1028,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "Grande Entrevista - Sinfonia",
@@ -1043,7 +1043,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "Curtas: Arbitragem I",
@@ -1058,7 +1058,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "Curtas: Vitor Constâncio II",
@@ -1073,11 +1073,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Montenegro em “sintonia absoluta” com Seguro contra pobreza",
-        "url": "https://eco.sapo.pt/2026/12/21/montenegro-em-sintonia-absoluta-com-seguro-sobre-combate-a-pobreza/",
+        "title": "Antiga diretora-geral do Fisco é a nova presidente da ADSE",
+        "url": "https://eco.sapo.pt/2026/12/21/antiga-diretora-geral-da-autoridade-tributaria-e-a-nova-presidente-da-adse/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1088,11 +1088,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Eurofighter. Consórcio entrega proposta para substituir F-16",
-        "url": "https://eco.sapo.pt/2026/12/21/eurofighter-consorcio-da-airbus-entrega-proposta-para-substituir-cacas-f-16/",
+        "title": "SATA recebeu quatro propostas firmes pela Azores Airlines",
+        "url": "https://eco.sapo.pt/2026/12/21/dona-da-efacec-entre-as-quatro-candidatas-a-privatizacao-da-azores-airlines/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1103,11 +1103,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Para as marcas, o Natal não acaba a 24 de dezembro",
-        "url": "https://eco.sapo.pt/opiniao/para-as-marcas-o-natal-nao-acaba-a-24-de-dezembro/",
+        "title": "Ajuste nos tarefeiros para não perder \"centenas de médicos\"",
+        "url": "https://eco.sapo.pt/2026/12/21/governo-aprova-ajuste-ao-regime-dos-tarefeiros-para-nao-perder-centenas-de-medicos/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1118,10 +1118,55 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       }
     ],
     "mundo": [
+      {
+        "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+        "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+        "source": "Al Jazeera",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Who is Saddam Haftar, the new military commander of east Libya?",
+        "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+        "source": "Al Jazeera",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Iraq condemns drone strike amid suspicion of assassination",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+        "source": "Al Jazeera",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
       {
         "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
         "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
@@ -1135,7 +1180,22 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+        "source": "The Guardian",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "Escalating US threats against Cuba raise fears of surprise attack",
@@ -1150,12 +1210,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Storm Diane batters Spain with 20-metre waves",
-        "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-        "source": "The Guardian",
+        "title": "Macron visita Líbano para apoiar tropas francesas e a estabilidade regional",
+        "url": "https://pt.euronews.com/2026/12/21/macron-visita-libano-para-apoiar-tropas-francesas-e-a-estabilidade-regional",
+        "source": "Euronews PT",
         "translated": false,
         "category": "mundo",
         "summary": "",
@@ -1165,12 +1225,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Two teenagers held over alleged terror plot against France's radical-left party",
-        "url": "https://www.lemonde.fr/en/france/article/2026/12/21/two-teenagers-held-over-alleged-terror-plot-against-france-s-radical-left-party_6809761_7.html",
-        "source": "Le Monde EN",
+        "title": "Notícias do dia | 21 de dezembro 2026 - Noite",
+        "url": "https://pt.euronews.com/video/2026/12/21/noticias-do-dia-21-de-dezembro-2026-noite",
+        "source": "Euronews PT",
         "translated": false,
         "category": "mundo",
         "summary": "",
@@ -1180,127 +1240,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Azerbaijani journalist Natig Javadli, symbol of crackdown on independent media, dies in prison",
-        "url": "https://www.lemonde.fr/en/international/article/2026/12/21/azerbaijani-journalist-natig-javadli-symbol-of-crackdown-on-independent-media-dies-in-prison_6809662_4.html",
-        "source": "Le Monde EN",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Mykhailo Fedorov, former Ukrainian defense minister: 'We are living through the last war fought by humans'",
-        "url": "https://www.lemonde.fr/en/international/article/2026/12/21/mykhailo-fedorov-former-ukrainian-defense-minister-we-are-living-through-the-last-war-fought-by-humans_6809599_4.html",
-        "source": "Le Monde EN",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "UK man gets life sentence for drugging, raping his wife",
-        "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Why Asia continues to struggle with deadly mining accidents",
-        "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Why are Iran's top universities slipping in the rankings?",
-        "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Serbian police arrest former PM and eight others over corruption",
-        "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
-        "source": "Al Jazeera",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
-        "source": "Al Jazeera",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Is UK PM Andy Burnham on track to end homelessness?",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
-        "source": "Al Jazeera",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "Tailândia descobre 240 migrantes em ilhas desabitadas durante investigação de tráfico humano",
@@ -1315,12 +1255,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "França: piloto Killian Rousseau vence Mundial de corrida de drones em Macau",
-        "url": "https://pt.euronews.com/video/2026/12/21/franca-piloto-killian-rousseau-vence-mundial-de-corrida-de-drones-em-macau",
-        "source": "Euronews PT",
+        "title": "In Spain, the left is reshaping itself around regional identities",
+        "url": "https://www.lemonde.fr/en/opinion/article/2026/12/22/in-spain-the-left-is-reshaping-itself-around-regional-identities_6810124_23.html",
+        "source": "Le Monde EN",
         "translated": false,
         "category": "mundo",
         "summary": "",
@@ -1330,12 +1270,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Austrália: povoação de Kingoonya ergue mata-moscas gigante para atrair turistas",
-        "url": "https://pt.euronews.com/video/2026/12/21/australia-povoacao-de-kingoonya-ergue-mata-moscas-gigante-para-atrair-turistas",
-        "source": "Euronews PT",
+        "title": "'Dune: Part Three' release in China in jeopardy over Dalai Lama reference",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/21/dune-part-three-release-in-china-in-jeopardy-over-dalai-lama-reference_6810091_4.html",
+        "source": "Le Monde EN",
         "translated": false,
         "category": "mundo",
         "summary": "",
@@ -1345,55 +1285,70 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Macron calls for new international force for southern Lebanon and for Israel to withdraw occupation",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/21/macron-calls-for-new-international-force-for-southern-lebanon_6810058_4.html",
+        "source": "Le Monde EN",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "US: House approves restrictions on chip exports",
+        "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+        "source": "DW News",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+        "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+        "source": "DW News",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+        "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+        "source": "DW News",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
       }
     ],
     "economia": [
-      {
-        "title": "Morreu Lance Henriksen, estrela de \"Aliens\", \"O Exterminador do Futuro\" e \"Millennium\"",
-        "url": "https://www.dn.pt/cultura/morreu-lance-henriksen-estrela-de-aliens-o-exterminador-do-futuro-e-millennium",
-        "source": "Dinheiro Vivo",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Roberto Martínez é o novo selecionador dos EUA",
-        "url": "https://www.dn.pt/desporto/roberto-martnez-o-novo-selecionador-dos-eua",
-        "source": "Dinheiro Vivo",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Espanha prolonga descontos nos combustíveis até final de janeiro de 2027",
-        "url": "http://dinheirovivo.dn.pt/economia/espanha-prolonga-descontos-nos-combustveis-at-final-de-janeiro-de-2027",
-        "source": "Dinheiro Vivo",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
       {
         "title": "How private credit toughed out its annus horribilis",
         "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
@@ -1407,7 +1362,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "Which economy did best in 2026?",
@@ -1422,7 +1377,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "AI will redraw the boundaries of companies",
@@ -1437,11 +1392,101 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+        "title": "Jensen Huang pede desculpa à equipa da Nvidia após escândalo e diz ter \"falhado\"",
+        "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/jensen-huang-pede-desculpa-a-equipa-da-nvidia-apos-escandalo-e-diz-ter-falhado",
+        "source": "Jornal de Negócios",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Um mundo pior",
+        "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/um-mundo-pior",
+        "source": "Jornal de Negócios",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Governo aprova regime de emergência para lamas das ETAR para vigorar até junho de 2027",
+        "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-aprova-regime-de-emergencia-para-lamas-das-etar-para-vigorar-ate-junho-de-2027",
+        "source": "Jornal de Negócios",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "I Liga. FC Porto mantém vantagem em Famalicão antes do dérbi de Lisboa",
+        "url": "https://www.dn.pt/desporto/i-liga-fc-porto-mantm-vantagem-em-famalico-antes-do-drbi-de-lisboa",
+        "source": "Dinheiro Vivo",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "EUA vão enviar mais militares para a Baía de Guantánamo em fase de incerteza sobre Cuba",
+        "url": "https://www.dn.pt/internacional/eua-vo-enviar-mais-militares-para-a-baa-de-guantnamo-em-fase-de-incerteza-sobre-cuba",
+        "source": "Dinheiro Vivo",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "FPF atenta ao debate sobre publicidade a apostas desportivas mas refere “particular relevância no financiamento do desporto\"",
+        "url": "https://www.dn.pt/desporto/fpf-atenta-ao-debate-sobre-publicidade-a-apostas-desportivas-mas-refere-particular-relevncia-no-financiamento-do-desporto",
+        "source": "Dinheiro Vivo",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 22",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1452,11 +1497,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "DJ Cedric Gervais on Opening Guest House Aspen",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-21/dj-cedric-gervais-on-opening-guest-house-aspen-video",
+        "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1467,11 +1512,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "The Path for Markets Is Higher in 2027, Says RBC's Calvasina",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-path-for-markets-is-higher-says-rbc-s-calvasina-video",
+        "title": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1482,13 +1527,58 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+        "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "UN to appoint its first interim leader in more than 60 years",
+        "url": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+        "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+        "source": "Financial Times",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
       }
     ],
     "portfolio": [
       {
-        "title": "Janus Henderson Global Adaptive Capital Allocation Managed Account Q3 2026 Commentary",
-        "url": "https://seekingalpha.com/article/4979440-janus-henderson-global-adaptive-capital-allocation-managed-account-q3-2026-commentary?source=feed_all_articles",
+        "title": "Oracle: Why I'm Turning Bullish",
+        "url": "https://seekingalpha.com/article/4979538-oracle-why-im-turning-bullish?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1499,11 +1589,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Glencore: Better Marketing, Lower Debt, But Limited Upside",
-        "url": "https://seekingalpha.com/article/4979439-glencore-better-marketing-lower-debt-but-limited-upside?source=feed_all_articles",
+        "title": "First Industrial Realty Trust: Investment-Grade REIT With Upside Expected In 2027",
+        "url": "https://seekingalpha.com/article/4979537-first-industrial-realty-trust-investment-grade-reit-with-upside-expected-in-2027?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1514,11 +1604,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Retirees, Stop Waiting 29 Years For Your Dividend Raise",
-        "url": "https://seekingalpha.com/article/4979438-retirees-stop-waiting-29-years-for-your-dividend-raise?source=feed_all_articles",
+        "title": "SDCL Efficiency Income Trust Plc 2027 Q2 - Results - Earnings Call Presentation",
+        "url": "https://seekingalpha.com/article/4979542-sdcl-efficiency-income-trust-plc-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1529,13 +1619,13 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       }
     ],
     "tecnologia": [
       {
-        "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-        "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
         "source": "TechCrunch",
         "translated": false,
         "category": "tecnologia",
@@ -1546,11 +1636,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+        "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
         "source": "TechCrunch",
         "translated": false,
         "category": "tecnologia",
@@ -1561,11 +1651,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
         "source": "TechCrunch",
         "translated": false,
         "category": "tecnologia",
@@ -1576,56 +1666,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-        "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-        "source": "Wired",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-        "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-        "source": "Wired",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-        "url": "https://www.wired.com/story/best-smart-chess-boards/",
-        "source": "Wired",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-        "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
         "source": "The Verge",
         "translated": false,
         "category": "tecnologia",
@@ -1636,11 +1681,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "The AirPods Max 2 are still down to their lowest price",
-        "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+        "title": "Congress approves warrantless surveillance — but swears change is coming",
+        "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
         "source": "The Verge",
         "translated": false,
         "category": "tecnologia",
@@ -1651,11 +1696,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+        "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
         "source": "The Verge",
         "translated": false,
         "category": "tecnologia",
@@ -1666,11 +1711,56 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Presentes tecnológicos de última hora: 20 sugestões que ainda chegam a tempo para oferecer no Natal",
-        "url": "https://tek.sapo.pt/multimedia/artigos/presentes-tecnologicos-de-ultima-hora-20-sugestoes-que-ainda-chegam-a-tempo-para-oferecer-no-natal/",
+        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+        "source": "Wired",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+        "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+        "source": "Wired",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+        "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+        "source": "Wired",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2026-12-22T00:03:14.621355+00:00"
+      },
+      {
+        "title": "Quando a IA copia tudo, o valor de uma empresa está no marketing",
+        "url": "https://tek.sapo.pt/opiniao/artigos/quando-a-ia-copia-tudo-o-valor-de-uma-empresa-esta-no-marketing/",
         "source": "SAPO Tek",
         "translated": false,
         "category": "tecnologia",
@@ -1681,11 +1771,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "É cliente da CGD? O que deve fazer depois do ciberataque que atingiu o Banco?",
-        "url": "https://tek.sapo.pt/noticias/internet/artigos/e-cliente-da-cgd-o-que-deve-fazer-depois-do-ciberataque-que-atingiu-o-banco/",
+        "title": "Como impedir que o Apple CarPlay comece a tocar música automaticamente no carro?",
+        "url": "https://tek.sapo.pt/how-to/artigos/como-impedir-que-o-apple-carplay-comece-a-tocar-musica-automaticamente-no-carro/",
         "source": "SAPO Tek",
         "translated": false,
         "category": "tecnologia",
@@ -1696,11 +1786,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
-        "title": "Plano de resposta a incidentes em grande escala já está publicado em Diário da República",
-        "url": "https://tek.sapo.pt/noticias/computadores/artigos/plano-de-resposta-a-incidentes-em-grande-escala-ja-esta-publicado-em-diario-da-republica/",
+        "title": "CGD notificou Centro de Cibersegurança ontem. Serviços ainda podem demorar dois dias a ser repostos",
+        "url": "https://tek.sapo.pt/noticias/computadores/artigos/cgd-notificou-centro-de-ciberseguranca-ontem-servicos-ainda-podem-demorar-dois-dias-a-ser-repostos/",
         "source": "SAPO Tek",
         "translated": false,
         "category": "tecnologia",
@@ -1711,100 +1801,10 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       }
     ],
     "carreira": [
-      {
-        "title": "Wells Fargo has closed dozens of bank branches in 2026: See the list of shuttered locations",
-        "url": "https://www.fastcompany.com/91660894/wells-fargo-closing-branches-2026-list-of-shuttered-bank-locations",
-        "source": "Fast Company",
-        "translated": false,
-        "category": "carreira",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "These 10 objects tell you everything you need to know about 2026",
-        "url": "https://www.fastcompany.com/91661225/these-10-objects-tell-you-everything-you-need-to-know-about-2026",
-        "source": "Fast Company",
-        "translated": false,
-        "category": "carreira",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "The AI travel revolution: What you need to know",
-        "url": "https://www.fastcompany.com/91661602/the-ai-travel-revolution-what-you-need-to-know",
-        "source": "Fast Company",
-        "translated": false,
-        "category": "carreira",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "When Green Means Cheaper, Faster, and Better",
-        "url": "/2026/12/when-green-means-cheaper-faster-and-better",
-        "source": "HBR",
-        "translated": false,
-        "category": "carreira",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "Investment Is Pouring into AI. What Does That Mean for Everyone Else?",
-        "url": "/2026/12/investment-is-pouring-into-ai-what-does-that-mean-for-everyone-else",
-        "source": "HBR",
-        "translated": false,
-        "category": "carreira",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
-      {
-        "title": "2026: The Year of Overwork and Overwhelm",
-        "url": "/2026/12/2026-the-year-of-overwork-and-overwhelm",
-        "source": "HBR",
-        "translated": false,
-        "category": "carreira",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
-      },
       {
         "title": "Four Habits of Tech-Savvy Leaders",
         "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
@@ -1818,7 +1818,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "The Trouble With Continuous Personal Growth",
@@ -1833,7 +1833,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       },
       {
         "title": "Designing Customization Journeys to Build More Valuable Customer Relationships",
@@ -1848,78 +1848,71 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2026-12-21T16:38:45.833150+00:00"
+        "date": "2026-12-22T00:03:14.621355+00:00"
       }
     ],
     "recomendacao": []
   },
   "summary": {
-    "headline": "Briefing de 21 de Dezembro de 2026",
+    "headline": "Briefing de 22 de Dezembro de 2026",
     "items": []
   },
   "connections": [],
   "stocks": [
     {
-      "symbol": "AAPL",
-      "label": "Apple",
-      "price": 340.05,
-      "change_pct": 0.68,
-      "up": true
-    },
-    {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 464.33,
-      "change_pct": 2.69,
+      "price": 458.76,
+      "change_pct": 1.46,
       "up": true
     },
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 141.57,
-      "change_pct": 0.24,
+      "price": 141.44,
+      "change_pct": 0.16,
       "up": true
     },
     {
       "symbol": "TSLA",
       "label": "Tesla",
-      "price": 394.24,
-      "change_pct": 0.23,
-      "up": true
+      "price": 391.54,
+      "change_pct": -0.46,
+      "up": false
     },
     {
       "symbol": "AMZN",
       "label": "Amazon",
-      "price": 267.64,
-      "change_pct": 1.23,
+      "price": 269.62,
+      "change_pct": 1.98,
       "up": true
     },
     {
       "symbol": "EURUSD=X",
       "label": "EUR/USD",
       "price": 1.07,
-      "change_pct": -0.27,
-      "up": false
+      "change_pct": 0.22,
+      "up": true
     },
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": 45096.39,
-      "change_pct": -2.82,
+      "price": 44944.19,
+      "change_pct": -3.15,
       "up": false
     },
     {
       "symbol": "GC=F",
       "label": "Ouro",
-      "price": 3643.7,
-      "change_pct": -0.93,
+      "price": 3644.8,
+      "change_pct": -0.9,
       "up": false
     }
   ],
   "portfolio_analysis": {
-    "total_change_pct": 0.13,
+    "total_change_pct": -0.1,
     "sentiment": "neutro",
-    "what_happened": "Mercado em alta: Apple, Microsoft, NVIDIA sobem; EUR/USD, Bitcoin, Ouro descem.",
+    "what_happened": "Mercado em baixa: Microsoft, NVIDIA, Amazon sobem; Tesla, Bitcoin, Ouro descem.",
     "what_to_do": "Manter posições.",
     "risks": "Volatilidade normal.",
     "tips": [
