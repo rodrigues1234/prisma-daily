@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T23:15:21.931570+00:00",
-  "run_id": "2027-01-01-23h",
+  "updated_at": "2027-01-02T14:15:11.643223+00:00",
+  "run_id": "2027-01-02-14h",
   "version": 6,
   "sources": [
     "Al Jazeera",
@@ -36,6 +36,81 @@
   "gemini_alert": "O serviço de IA não respondeu neste run. Os artigos são mostrados sem tradução ou análise, categorizados automaticamente por fonte.",
   "articles": [
     {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "translated": false,
+      "category": "breaking",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "translated": false,
+      "category": "breaking",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "translated": false,
+      "category": "breaking",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "source": "The Guardian",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "The Guardian",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
       "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
       "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
       "source": "The Guardian",
@@ -48,217 +123,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-      "source": "The Guardian",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-      "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-      "source": "The Guardian",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "translated": false,
-      "category": "breaking",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Explosões ouvidas em várias cidades iranianas. Imprensa norte-americana diz que Trump deu luz verde a ataque",
-      "url": "https://www.publico.pt/2027/01/01/mundo/noticia/explosoes-ouvidas-teerao-mashhad-nao-sao-conhecidas-causas-2199970",
-      "source": "Público",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "“Sensível” ou “erro grave”: partidos dividem-se sobre mensagem de ano novo de Seguro",
-      "url": "https://www.publico.pt/2027/01/01/politica/noticia/sensivel-erro-grave-partidos-dividemse-mensagem-ano-novo-seguro-2199966",
-      "source": "Público",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Sobe para 72 o número de mortos em avalanches na Caxemira indiana",
-      "url": "https://www.publico.pt/2027/01/01/mundo/noticia/sobe-72-numero-mortos-avalanches-caxemira-indiana-2199967",
-      "source": "Público",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Israel: bombardeamentos em Gaza matam 18 palestinianos, incluindo criança, no primeiro dia do ano",
-      "url": "https://pt.euronews.com/2027/01/01/israel-bombardeamentos-em-gaza-matam-18-palestinianos-incluindo-crianca-no-primeiro-dia-do",
-      "source": "Euronews PT",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Notícias do dia | 1 de janeiro 2027 - Noite",
-      "url": "https://pt.euronews.com/video/2027/01/01/noticias-do-dia-1-de-janeiro-2027-noite",
-      "source": "Euronews PT",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Países Baixos: cerca de 10 mil pessoas fazem mergulho gelado de Ano Novo",
-      "url": "https://pt.euronews.com/video/2027/01/01/paises-baixos-cerca-de-10-mil-pessoas-fazem-mergulho-gelado-de-ano-novo",
-      "source": "Euronews PT",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "UK migrant crossings fall to lowest level in six years in 2026",
-      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-      "source": "Al Jazeera",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Did Iran supply Cuba with drones? What we know about US claims",
-      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "source": "Al Jazeera",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Several injured after truck explodes in New York",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-      "source": "Al Jazeera",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "Grande Entrevista - Sinfonia",
@@ -273,7 +138,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "Curtas: Arbitragem I",
@@ -288,7 +153,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "Curtas: Vitor Constâncio II",
@@ -303,7 +168,187 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+      "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Iraque contabiliza 15 mortos após ataques atribuídos a EUA e Israel em Karbala",
+      "url": "https://pt.euronews.com/video/2027/01/02/iraque-contabiliza-15-mortos-apos-ataques-atribuidos-a-eua-e-israel-em-karbala",
+      "source": "Euronews PT",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Médio Oriente: encerramentos de espaço aéreo e cancelamentos de voos afetam passageiros",
+      "url": "https://pt.euronews.com/2027/01/02/medio-oriente-encerramentos-de-espaco-aereo-e-cancelamentos-de-voos-afetam-passageiros",
+      "source": "Euronews PT",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Irão sofre ataques dos EUA e de Israel com pelo menos 58 mortos",
+      "url": "https://pt.euronews.com/video/2027/01/02/irao-sofre-ataques-dos-eua-e-de-israel-com-pelo-menos-58-mortos",
+      "source": "Euronews PT",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "UE e maioria dos países apelam ao diálogo mas não condenam os ataques contra o Irão",
+      "url": "https://www.publico.pt/2027/01/02/mundo/noticia/ue-maioria-paises-apela-dialogo-nao-condena-ataques-irao-2199993",
+      "source": "Público",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Aviação volta a sofrer com conflito no Médio Oriente, Lisboa já tem dois voos cancelados",
+      "url": "https://www.publico.pt/2027/01/02/economia/noticia/aviacao-voltar-sofrer-conflito-medio-oriente-lisboa-ja-dois-voos-cancelados-2199989",
+      "source": "Público",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Quais as tendências para os cabelos na ponte Brasil-Portugal para 2027?",
+      "url": "https://www.publico.pt/2027/01/02/publico-brasil/noticia/tendencias-cabelos-ponte-brasilportugal-2027-2199985",
+      "source": "Público",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Russia resumes air strikes on Ukraine after fragile truce ends",
+      "url": "https://www.lemonde.fr/en/international/article/2027/01/02/russia-resumes-air-strikes-on-ukraine-after-fragile-truce-ends_6816897_5.html",
+      "source": "Le Monde EN",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "In southern Lebanon, explosive remnants pose deadly threat: 'If I make a phone call, could I trigger the bomb?'",
+      "url": "https://www.lemonde.fr/en/international/article/2027/01/02/in-southern-lebanon-explosive-remnants-pose-deadly-threat-if-i-make-a-phone-call-could-i-trigger-the-bomb_6816909_4.html",
+      "source": "Le Monde EN",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "US and Israel launch new wave of strikes on Iran",
+      "url": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-wave-of-strikes-on-iran_6816905_4.html",
+      "source": "Le Monde EN",
+      "translated": false,
+      "category": "mundo",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "In praise of pessimistic newspapers",
@@ -318,7 +363,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "Which stock markets did best in 2026?",
@@ -333,7 +378,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
@@ -348,187 +393,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "New Year truce between Russia and Ukraine ends",
-      "url": "https://www.lemonde.fr/en/international/article/2027/01/01/new-year-truce-between-russia-and-ukraine-ends_6816897_4.html",
-      "source": "Le Monde EN",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "UK withdraws diplomatic staff from Iran over security concerns",
-      "url": "https://www.lemonde.fr/en/international/article/2027/01/01/uk-withdraws-diplomatic-staff-from-iran-over-security-concerns_6816896_4.html",
-      "source": "Le Monde EN",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "2027, a pivotal election year that could radically alter Europe's face",
-      "url": "https://www.lemonde.fr/en/international/article/2027/01/01/2027-a-pivotal-election-year-that-could-radically-alter-europe-s-face_6816893_4.html",
-      "source": "Le Monde EN",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
-      "url": "https://seekingalpha.com/article/4981455-motorola-solutions-up-49-percent-and-im-holding-not-buying?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Abivax: Too Much Is Priced In Here, Without Proving Standard-Of-Care Status",
-      "url": "https://seekingalpha.com/article/4981454-abivax-too-much-is-priced-in-here-without-proving-standard-of-care-status?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "H.B. Fuller Company Is Being Underestimated",
-      "url": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated?source=feed_all_articles",
-      "source": "Seeking Alpha",
-      "translated": false,
-      "category": "portfolio",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "How to regain control of your feed if you’re sticking with social media",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "source": "TechCrunch",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "SPACs are back, and robot makers are lining up to use them",
-      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-      "source": "TechCrunch",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "The government squeezes in one more startup stake before 2027",
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-      "source": "TechCrunch",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "\"Sobre o essencial, Portugal pode e deve entender-se\". Seguro insiste na necessidade de compromissos em áreas como saúde e habitação",
-      "url": "https://www.dn.pt/pol%C3%ADtica/sobre-o-essencial-portugal-pode-e-deve-entender-se-seguro-insiste-na-necessidade-de-compromissos-em-reas-como-sade-e-habitao",
-      "source": "Dinheiro Vivo",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Veja aqui a primeira chave do Euromilhões sorteada em 2027",
-      "url": "https://www.dn.pt/sociedade/veja-aqui-a-primeira-chave-do-euromilhes-sorteada-em-2027",
-      "source": "Dinheiro Vivo",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Governo autoriza promoções de 2000 militares da GNR",
-      "url": "https://www.dn.pt/sociedade/governo-autoriza-promoes-de-2000-militares-da-gnr",
-      "source": "Dinheiro Vivo",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -543,7 +408,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "Google raises Pixel 11 prices by up to $350",
@@ -558,7 +423,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -573,12 +438,12 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-      "url": "https://www.wired.com/review/hyte-y50/",
-      "source": "Wired",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
       "translated": false,
       "category": "tecnologia",
       "summary": "",
@@ -588,12 +453,12 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "Best Humidifier for Home, Travel & More (2026)",
-      "url": "https://www.wired.com/story/best-humidifiers/",
-      "source": "Wired",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch",
       "translated": false,
       "category": "tecnologia",
       "summary": "",
@@ -603,12 +468,12 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
-      "source": "Wired",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
       "translated": false,
       "category": "tecnologia",
       "summary": "",
@@ -618,11 +483,56 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "US, Israel Launch Fresh Air Strikes in Iran, Axios Reports",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+      "title": "COPP: Captures Some Of The US Advantage On New Tariffs",
+      "url": "https://seekingalpha.com/article/4981529-copp-captures-some-of-the-us-advantage-on-new-tariffs?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "translated": false,
+      "category": "portfolio",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Anthropic Is Standing Precariously Close To The Cliff (Rating Downgrade)",
+      "url": "https://seekingalpha.com/article/4981535-anthropic-standing-precariously-close-to-cliff-rating-downgrade?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "translated": false,
+      "category": "portfolio",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "SailPoint: The 79% Owner Is Selling, But Growth Prospects Look Good",
+      "url": "https://seekingalpha.com/article/4981491-sailpoint-79-percent-owner-selling-growth-prospects-look-good?source=feed_all_articles",
+      "source": "Seeking Alpha",
+      "translated": false,
+      "category": "portfolio",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Iran War Escalation Tests Incoming Democratic Congress",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-war-escalation-tests-incoming-democratic-congress-video",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -633,11 +543,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "Odd Lots: The Story of the Year That Was Overblown",
-      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+      "title": "Israel and US Face Questions Over Iran War Objectives",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/israel-and-us-face-questions-over-iran-war-objectives-video",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -648,11 +558,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "title": "Middle East Hubs (Saudi Arabia, UAE) Face Fresh Shock as Iran War Resumes",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes",
       "source": "Bloomberg",
       "translated": false,
       "category": "economia",
@@ -663,7 +573,262 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "IRS e IRC descem, mas IVA zero e mais-valias vão ao TC",
+      "url": "https://eco.sapo.pt/2027/01/02/irs-e-irc-descem-mas-iva-zero-e-isencao-de-mais-valias-vao-ao-constitucional-saiba-o-que-muda-nos-impostos-em-2027/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Centenas de pessoas detidas na última semana nas operações de fiscalização rodoviária",
+      "url": "https://eco.sapo.pt/2027/01/02/centenas-de-pessoas-detidas-na-ultima-semana-nas-operacoes-de-fiscalizacao-rodoviaria/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "IRS baixa com atualizações automáticas e IRC recua para 18%",
+      "url": "https://eco.sapo.pt/2027/01/02/irs-baixa-com-atualizacoes-automaticas-e-irc-recua-para-18-em-2027/",
+      "source": "Eco",
+      "translated": false,
+      "category": "portugal",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+      "url": "https://www.wired.com/story/best-gaming-monitors/",
+      "source": "Wired",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Exoskeletons Are Coming for Your Knees",
+      "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
+      "source": "Wired",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+      "url": "https://www.wired.com/story/best-handheld-vacuums/",
+      "source": "Wired",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Release your font rage with our new game, Fontsmasher",
+      "url": "https://www.fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game",
+      "source": "Fast Company",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
+      "url": "https://www.fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum",
+      "source": "Fast Company",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Watch out, YouTube: This free site turns the Internet Archive into live ’90s cable",
+      "url": "https://www.fastcompany.com/91661023/watch-internet-archive-video",
+      "source": "Fast Company",
+      "translated": false,
+      "category": "carreira",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Fresno volta a Portugal em fevereiro",
+      "url": "https://dnbrasil.dn.pt/fresno-volta-a-portugal-em-fevereiro",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Mojtaba Khamenei. O líder na sombra que o pai não queria como sucessor",
+      "url": "https://www.dn.pt/internacional/mojtaba-khamenei-o-lder-na-sombra-que-o-pai-no-queria-como-sucessor",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "EUA divulgam vídeo do lançamento da \"Mãe de Todas as Bombas\" contra ilha iraniana",
+      "url": "https://www.dn.pt/internacional/eua-divulgam-vdeo-do-lanamento-da-me-de-todas-as-bombas-contra-ilha-iraniana",
+      "source": "Dinheiro Vivo",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "What is the ‘Mother of all bombs’?",
+      "url": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Trump’s Iran strikes deepen rift with western allies",
+      "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+      "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+      "source": "Financial Times",
+      "translated": false,
+      "category": "economia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "2027 traz eclipses, superluas e mais oportunidades para observar o céu. Marque estas datas na agenda",
+      "url": "https://tek.sapo.pt/noticias/ciencia/artigos/2027-traz-eclipses-superluas-e-mais-oportunidades-para-observar-o-ceu-marque-estas-datas-na-agenda/",
+      "source": "SAPO Tek",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
+    },
+    {
+      "title": "Bankrupt.exe: o globo 3D que mostra em direto os ciberataques a bancos de todo o mundo",
+      "url": "https://tek.sapo.pt/extras/site-do-dia/artigos/bankrupt-exe-o-globo-3d-que-mostra-em-direto-os-ciberataques-a-bancos-de-todo-o-mundo/",
+      "source": "SAPO Tek",
+      "translated": false,
+      "category": "tecnologia",
+      "summary": "",
+      "why": "",
+      "impact": "",
+      "impact_level": "médio",
+      "breaking": false,
+      "recomendacao": false,
+      "enriched": false,
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "OpenAI permite criar e testar aplicações para iPhone diretamente no telemóvel",
@@ -678,131 +843,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "Monitor OLED 5K2K da LG chega aos 1.700 nits. Modelo de 45 polegadas em estreia na CES 2027",
-      "url": "https://tek.sapo.pt/noticias/computadores/artigos/monitor-oled-5k2k-da-lg-chega-aos-1-700-nits-modelo-de-45-polegadas-em-estreia-na-ces-2027/",
-      "source": "SAPO Tek",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Novo ano começa com fogos de artifício cósmicos e paisagens de outro mundo",
-      "url": "https://tek.sapo.pt/multimedia/artigos/novo-ano-comeca-com-fogos-de-artificio-cosmicos-e-paisagens-de-outro-mundo/",
-      "source": "SAPO Tek",
-      "translated": false,
-      "category": "tecnologia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Iran: Explosions hit Tehran, Mashhad — state media",
-      "url": "https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Severe storm washes out New Year celebrations across California",
-      "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Cuba marks revolution anniversary amid questions over US strikes",
-      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "translated": false,
-      "category": "mundo",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "BCP, CGD e Santander somam 51% do crédito garantido pelo BPF",
-      "url": "https://eco.sapo.pt/2027/01/01/bcp-cgd-e-santander-somam-51-do-credito-garantido-pelo-bpf/",
-      "source": "Eco",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Seguro dedica Presidência Aberta à criação de riqueza",
-      "url": "https://eco.sapo.pt/2027/01/01/seguro-dedica-presidencia-aberta-a-criacao-de-riqueza/",
-      "source": "Eco",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Urgências? “Não podemos continuar assim”, avisa Seguro",
-      "url": "https://eco.sapo.pt/2027/01/01/urgencias-nao-podemos-continuar-assim-avisa-seguro/",
-      "source": "Eco",
-      "translated": false,
-      "category": "portugal",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Livre propõe devolver até 200 euros de IVA para quem está nos dois primeiros escalões de IRS",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-propoe-devolver-ate-200-euros-de-iva-para-quem-esta-nos-dois-primeiros-escaloes-de-irs",
+      "title": "Pelo menos 27 mortos em ataques que atingiram fábrica automóvel no Irão",
+      "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/pelo-menos-27-mortos-em-ataques-que-atingiram-fabrica-automovel-no-irao",
       "source": "Jornal de Negócios",
       "translated": false,
       "category": "economia",
@@ -813,11 +858,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "Seguro pede “compromissos duradouros” em várias áreas. “Portugal pode e deve entender-se”",
-      "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-pede-compromissos-duradouros-em-varias-areas-portugal-pode-e-deve-entender-se",
+      "title": "O Algarve num copo sem álcool",
+      "url": "https://www.jornaldenegocios.pt/weekend/vinhos/detalhe/o-algarve-num-copo-sem-alcool",
       "source": "Jornal de Negócios",
       "translated": false,
       "category": "economia",
@@ -828,11 +873,11 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
-      "title": "Governo autoriza promoção de dois mil militares da GNR",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-autoriza-promocao-de-dois-mil-militares-da-gnr",
+      "title": "Irão anuncia ataques de retaliação contra instalações petrolíferas",
+      "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/teerao-anuncia-ataques-de-retaliacao-contra-instalacoes-petroliferas",
       "source": "Jornal de Negócios",
       "translated": false,
       "category": "economia",
@@ -843,7 +888,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "7 Things to Stop Doing in 2027",
@@ -858,7 +903,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "The 10 Most Popular HBR Articles of December 2026",
@@ -873,7 +918,7 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     },
     {
       "title": "A Year of “Life’s Work” Interviews",
@@ -888,59 +933,14 @@
       "breaking": false,
       "recomendacao": false,
       "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "Explosions rock Tehran and other Iranian cities",
-      "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-      "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
-    },
-    {
-      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-      "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "translated": false,
-      "category": "economia",
-      "summary": "",
-      "why": "",
-      "impact": "",
-      "impact_level": "médio",
-      "breaking": false,
-      "recomendacao": false,
-      "enriched": false,
-      "date": "2027-01-01T23:15:21.931570+00:00"
+      "date": "2027-01-02T14:15:11.643223+00:00"
     }
   ],
   "categories": {
     "breaking": [
       {
-        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -951,11 +951,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+        "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -966,11 +966,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-        "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "translated": false,
         "category": "breaking",
@@ -981,55 +981,10 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       }
     ],
     "portugal": [
-      {
-        "title": "Explosões ouvidas em várias cidades iranianas. Imprensa norte-americana diz que Trump deu luz verde a ataque",
-        "url": "https://www.publico.pt/2027/01/01/mundo/noticia/explosoes-ouvidas-teerao-mashhad-nao-sao-conhecidas-causas-2199970",
-        "source": "Público",
-        "translated": false,
-        "category": "portugal",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "“Sensível” ou “erro grave”: partidos dividem-se sobre mensagem de ano novo de Seguro",
-        "url": "https://www.publico.pt/2027/01/01/politica/noticia/sensivel-erro-grave-partidos-dividemse-mensagem-ano-novo-seguro-2199966",
-        "source": "Público",
-        "translated": false,
-        "category": "portugal",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Sobe para 72 o número de mortos em avalanches na Caxemira indiana",
-        "url": "https://www.publico.pt/2027/01/01/mundo/noticia/sobe-72-numero-mortos-avalanches-caxemira-indiana-2199967",
-        "source": "Público",
-        "translated": false,
-        "category": "portugal",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
       {
         "title": "Grande Entrevista - Sinfonia",
         "url": "http://observador21.blogspot.com/2010/03/grande-entrevista-sinfonia.html",
@@ -1043,7 +998,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "Curtas: Arbitragem I",
@@ -1058,7 +1013,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "Curtas: Vitor Constâncio II",
@@ -1073,11 +1028,56 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "BCP, CGD e Santander somam 51% do crédito garantido pelo BPF",
-        "url": "https://eco.sapo.pt/2027/01/01/bcp-cgd-e-santander-somam-51-do-credito-garantido-pelo-bpf/",
+        "title": "UE e maioria dos países apelam ao diálogo mas não condenam os ataques contra o Irão",
+        "url": "https://www.publico.pt/2027/01/02/mundo/noticia/ue-maioria-paises-apela-dialogo-nao-condena-ataques-irao-2199993",
+        "source": "Público",
+        "translated": false,
+        "category": "portugal",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Aviação volta a sofrer com conflito no Médio Oriente, Lisboa já tem dois voos cancelados",
+        "url": "https://www.publico.pt/2027/01/02/economia/noticia/aviacao-voltar-sofrer-conflito-medio-oriente-lisboa-ja-dois-voos-cancelados-2199989",
+        "source": "Público",
+        "translated": false,
+        "category": "portugal",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Quais as tendências para os cabelos na ponte Brasil-Portugal para 2027?",
+        "url": "https://www.publico.pt/2027/01/02/publico-brasil/noticia/tendencias-cabelos-ponte-brasilportugal-2027-2199985",
+        "source": "Público",
+        "translated": false,
+        "category": "portugal",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "IRS e IRC descem, mas IVA zero e mais-valias vão ao TC",
+        "url": "https://eco.sapo.pt/2027/01/02/irs-e-irc-descem-mas-iva-zero-e-isencao-de-mais-valias-vao-ao-constitucional-saiba-o-que-muda-nos-impostos-em-2027/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1088,11 +1088,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Seguro dedica Presidência Aberta à criação de riqueza",
-        "url": "https://eco.sapo.pt/2027/01/01/seguro-dedica-presidencia-aberta-a-criacao-de-riqueza/",
+        "title": "Centenas de pessoas detidas na última semana nas operações de fiscalização rodoviária",
+        "url": "https://eco.sapo.pt/2027/01/02/centenas-de-pessoas-detidas-na-ultima-semana-nas-operacoes-de-fiscalizacao-rodoviaria/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1103,11 +1103,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Urgências? “Não podemos continuar assim”, avisa Seguro",
-        "url": "https://eco.sapo.pt/2027/01/01/urgencias-nao-podemos-continuar-assim-avisa-seguro/",
+        "title": "IRS baixa com atualizações automáticas e IRC recua para 18%",
+        "url": "https://eco.sapo.pt/2027/01/02/irs-baixa-com-atualizacoes-automaticas-e-irc-recua-para-18-em-2027/",
         "source": "Eco",
         "translated": false,
         "category": "portugal",
@@ -1118,10 +1118,40 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       }
     ],
     "mundo": [
+      {
+        "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+        "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+        "source": "The Guardian",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+        "source": "The Guardian",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
       {
         "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
         "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
@@ -1135,86 +1165,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-        "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-        "source": "The Guardian",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-        "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-        "source": "The Guardian",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Israel: bombardeamentos em Gaza matam 18 palestinianos, incluindo criança, no primeiro dia do ano",
-        "url": "https://pt.euronews.com/2027/01/01/israel-bombardeamentos-em-gaza-matam-18-palestinianos-incluindo-crianca-no-primeiro-dia-do",
-        "source": "Euronews PT",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Notícias do dia | 1 de janeiro 2027 - Noite",
-        "url": "https://pt.euronews.com/video/2027/01/01/noticias-do-dia-1-de-janeiro-2027-noite",
-        "source": "Euronews PT",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Países Baixos: cerca de 10 mil pessoas fazem mergulho gelado de Ano Novo",
-        "url": "https://pt.euronews.com/video/2027/01/01/paises-baixos-cerca-de-10-mil-pessoas-fazem-mergulho-gelado-de-ano-novo",
-        "source": "Euronews PT",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "UK migrant crossings fall to lowest level in six years in 2026",
-        "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+        "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
         "source": "Al Jazeera",
         "translated": false,
         "category": "mundo",
@@ -1225,11 +1180,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Did Iran supply Cuba with drones? What we know about US claims",
-        "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+        "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+        "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
         "source": "Al Jazeera",
         "translated": false,
         "category": "mundo",
@@ -1240,11 +1195,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Several injured after truck explodes in New York",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+        "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
         "source": "Al Jazeera",
         "translated": false,
         "category": "mundo",
@@ -1255,11 +1210,56 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "New Year truce between Russia and Ukraine ends",
-        "url": "https://www.lemonde.fr/en/international/article/2027/01/01/new-year-truce-between-russia-and-ukraine-ends_6816897_4.html",
+        "title": "Iraque contabiliza 15 mortos após ataques atribuídos a EUA e Israel em Karbala",
+        "url": "https://pt.euronews.com/video/2027/01/02/iraque-contabiliza-15-mortos-apos-ataques-atribuidos-a-eua-e-israel-em-karbala",
+        "source": "Euronews PT",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Médio Oriente: encerramentos de espaço aéreo e cancelamentos de voos afetam passageiros",
+        "url": "https://pt.euronews.com/2027/01/02/medio-oriente-encerramentos-de-espaco-aereo-e-cancelamentos-de-voos-afetam-passageiros",
+        "source": "Euronews PT",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Irão sofre ataques dos EUA e de Israel com pelo menos 58 mortos",
+        "url": "https://pt.euronews.com/video/2027/01/02/irao-sofre-ataques-dos-eua-e-de-israel-com-pelo-menos-58-mortos",
+        "source": "Euronews PT",
+        "translated": false,
+        "category": "mundo",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Russia resumes air strikes on Ukraine after fragile truce ends",
+        "url": "https://www.lemonde.fr/en/international/article/2027/01/02/russia-resumes-air-strikes-on-ukraine-after-fragile-truce-ends_6816897_5.html",
         "source": "Le Monde EN",
         "translated": false,
         "category": "mundo",
@@ -1270,11 +1270,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "UK withdraws diplomatic staff from Iran over security concerns",
-        "url": "https://www.lemonde.fr/en/international/article/2027/01/01/uk-withdraws-diplomatic-staff-from-iran-over-security-concerns_6816896_4.html",
+        "title": "In southern Lebanon, explosive remnants pose deadly threat: 'If I make a phone call, could I trigger the bomb?'",
+        "url": "https://www.lemonde.fr/en/international/article/2027/01/02/in-southern-lebanon-explosive-remnants-pose-deadly-threat-if-i-make-a-phone-call-could-i-trigger-the-bomb_6816909_4.html",
         "source": "Le Monde EN",
         "translated": false,
         "category": "mundo",
@@ -1285,11 +1285,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "2027, a pivotal election year that could radically alter Europe's face",
-        "url": "https://www.lemonde.fr/en/international/article/2027/01/01/2027-a-pivotal-election-year-that-could-radically-alter-europe-s-face_6816893_4.html",
+        "title": "US and Israel launch new wave of strikes on Iran",
+        "url": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-wave-of-strikes-on-iran_6816905_4.html",
         "source": "Le Monde EN",
         "translated": false,
         "category": "mundo",
@@ -1300,52 +1300,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Iran: Explosions hit Tehran, Mashhad — state media",
-        "url": "https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Severe storm washes out New Year celebrations across California",
-        "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Cuba marks revolution anniversary amid questions over US strikes",
-        "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
-        "source": "DW News",
-        "translated": false,
-        "category": "mundo",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       }
     ],
     "economia": [
@@ -1362,7 +1317,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "Which stock markets did best in 2026?",
@@ -1377,7 +1332,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
@@ -1392,56 +1347,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "\"Sobre o essencial, Portugal pode e deve entender-se\". Seguro insiste na necessidade de compromissos em áreas como saúde e habitação",
-        "url": "https://www.dn.pt/pol%C3%ADtica/sobre-o-essencial-portugal-pode-e-deve-entender-se-seguro-insiste-na-necessidade-de-compromissos-em-reas-como-sade-e-habitao",
-        "source": "Dinheiro Vivo",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Veja aqui a primeira chave do Euromilhões sorteada em 2027",
-        "url": "https://www.dn.pt/sociedade/veja-aqui-a-primeira-chave-do-euromilhes-sorteada-em-2027",
-        "source": "Dinheiro Vivo",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Governo autoriza promoções de 2000 militares da GNR",
-        "url": "https://www.dn.pt/sociedade/governo-autoriza-promoes-de-2000-militares-da-gnr",
-        "source": "Dinheiro Vivo",
-        "translated": false,
-        "category": "economia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "US, Israel Launch Fresh Air Strikes in Iran, Axios Reports",
-        "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+        "title": "Iran War Escalation Tests Incoming Democratic Congress",
+        "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-war-escalation-tests-incoming-democratic-congress-video",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1452,11 +1362,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Odd Lots: The Story of the Year That Was Overblown",
-        "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+        "title": "Israel and US Face Questions Over Iran War Objectives",
+        "url": "https://www.bloomberg.com/news/videos/2027-01-02/israel-and-us-face-questions-over-iran-war-objectives-video",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1467,11 +1377,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
-        "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+        "title": "Middle East Hubs (Saudi Arabia, UAE) Face Fresh Shock as Iran War Resumes",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes",
         "source": "Bloomberg",
         "translated": false,
         "category": "economia",
@@ -1482,12 +1392,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Livre propõe devolver até 200 euros de IVA para quem está nos dois primeiros escalões de IRS",
-        "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-propoe-devolver-ate-200-euros-de-iva-para-quem-esta-nos-dois-primeiros-escaloes-de-irs",
-        "source": "Jornal de Negócios",
+        "title": "Fresno volta a Portugal em fevereiro",
+        "url": "https://dnbrasil.dn.pt/fresno-volta-a-portugal-em-fevereiro",
+        "source": "Dinheiro Vivo",
         "translated": false,
         "category": "economia",
         "summary": "",
@@ -1497,12 +1407,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Seguro pede “compromissos duradouros” em várias áreas. “Portugal pode e deve entender-se”",
-        "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-pede-compromissos-duradouros-em-varias-areas-portugal-pode-e-deve-entender-se",
-        "source": "Jornal de Negócios",
+        "title": "Mojtaba Khamenei. O líder na sombra que o pai não queria como sucessor",
+        "url": "https://www.dn.pt/internacional/mojtaba-khamenei-o-lder-na-sombra-que-o-pai-no-queria-como-sucessor",
+        "source": "Dinheiro Vivo",
         "translated": false,
         "category": "economia",
         "summary": "",
@@ -1512,12 +1422,12 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Governo autoriza promoção de dois mil militares da GNR",
-        "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-autoriza-promocao-de-dois-mil-militares-da-gnr",
-        "source": "Jornal de Negócios",
+        "title": "EUA divulgam vídeo do lançamento da \"Mãe de Todas as Bombas\" contra ilha iraniana",
+        "url": "https://www.dn.pt/internacional/eua-divulgam-vdeo-do-lanamento-da-me-de-todas-as-bombas-contra-ilha-iraniana",
+        "source": "Dinheiro Vivo",
         "translated": false,
         "category": "economia",
         "summary": "",
@@ -1527,11 +1437,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Explosions rock Tehran and other Iranian cities",
-        "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+        "title": "What is the ‘Mother of all bombs’?",
+        "url": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
         "source": "Financial Times",
         "translated": false,
         "category": "economia",
@@ -1542,11 +1452,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-        "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+        "title": "Trump’s Iran strikes deepen rift with western allies",
+        "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
         "source": "Financial Times",
         "translated": false,
         "category": "economia",
@@ -1557,11 +1467,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-        "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+        "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+        "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
         "source": "Financial Times",
         "translated": false,
         "category": "economia",
@@ -1572,13 +1482,58 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Pelo menos 27 mortos em ataques que atingiram fábrica automóvel no Irão",
+        "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/pelo-menos-27-mortos-em-ataques-que-atingiram-fabrica-automovel-no-irao",
+        "source": "Jornal de Negócios",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "O Algarve num copo sem álcool",
+        "url": "https://www.jornaldenegocios.pt/weekend/vinhos/detalhe/o-algarve-num-copo-sem-alcool",
+        "source": "Jornal de Negócios",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Irão anuncia ataques de retaliação contra instalações petrolíferas",
+        "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/teerao-anuncia-ataques-de-retaliacao-contra-instalacoes-petroliferas",
+        "source": "Jornal de Negócios",
+        "translated": false,
+        "category": "economia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
       }
     ],
     "portfolio": [
       {
-        "title": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
-        "url": "https://seekingalpha.com/article/4981455-motorola-solutions-up-49-percent-and-im-holding-not-buying?source=feed_all_articles",
+        "title": "COPP: Captures Some Of The US Advantage On New Tariffs",
+        "url": "https://seekingalpha.com/article/4981529-copp-captures-some-of-the-us-advantage-on-new-tariffs?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1589,11 +1544,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Abivax: Too Much Is Priced In Here, Without Proving Standard-Of-Care Status",
-        "url": "https://seekingalpha.com/article/4981454-abivax-too-much-is-priced-in-here-without-proving-standard-of-care-status?source=feed_all_articles",
+        "title": "Anthropic Is Standing Precariously Close To The Cliff (Rating Downgrade)",
+        "url": "https://seekingalpha.com/article/4981535-anthropic-standing-precariously-close-to-cliff-rating-downgrade?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1604,11 +1559,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "H.B. Fuller Company Is Being Underestimated",
-        "url": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated?source=feed_all_articles",
+        "title": "SailPoint: The 79% Owner Is Selling, But Growth Prospects Look Good",
+        "url": "https://seekingalpha.com/article/4981491-sailpoint-79-percent-owner-selling-growth-prospects-look-good?source=feed_all_articles",
         "source": "Seeking Alpha",
         "translated": false,
         "category": "portfolio",
@@ -1619,55 +1574,10 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       }
     ],
     "tecnologia": [
-      {
-        "title": "How to regain control of your feed if you’re sticking with social media",
-        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-        "source": "TechCrunch",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "SPACs are back, and robot makers are lining up to use them",
-        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-        "source": "TechCrunch",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "The government squeezes in one more startup stake before 2027",
-        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-        "source": "TechCrunch",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
       {
         "title": "Plaud says a hacker may have accessed your private recordings and conversations",
         "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
@@ -1681,7 +1591,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "Google raises Pixel 11 prices by up to $350",
@@ -1696,7 +1606,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -1711,11 +1621,56 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-        "url": "https://www.wired.com/review/hyte-y50/",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "source": "TechCrunch",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "source": "TechCrunch",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "The government squeezes in one more startup stake before 2027",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "source": "TechCrunch",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+        "url": "https://www.wired.com/story/best-gaming-monitors/",
         "source": "Wired",
         "translated": false,
         "category": "tecnologia",
@@ -1726,11 +1681,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Best Humidifier for Home, Travel & More (2026)",
-        "url": "https://www.wired.com/story/best-humidifiers/",
+        "title": "Exoskeletons Are Coming for Your Knees",
+        "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
         "source": "Wired",
         "translated": false,
         "category": "tecnologia",
@@ -1741,11 +1696,11 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
-        "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-        "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+        "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+        "url": "https://www.wired.com/story/best-handheld-vacuums/",
         "source": "Wired",
         "translated": false,
         "category": "tecnologia",
@@ -1756,7 +1711,37 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "2027 traz eclipses, superluas e mais oportunidades para observar o céu. Marque estas datas na agenda",
+        "url": "https://tek.sapo.pt/noticias/ciencia/artigos/2027-traz-eclipses-superluas-e-mais-oportunidades-para-observar-o-ceu-marque-estas-datas-na-agenda/",
+        "source": "SAPO Tek",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Bankrupt.exe: o globo 3D que mostra em direto os ciberataques a bancos de todo o mundo",
+        "url": "https://tek.sapo.pt/extras/site-do-dia/artigos/bankrupt-exe-o-globo-3d-que-mostra-em-direto-os-ciberataques-a-bancos-de-todo-o-mundo/",
+        "source": "SAPO Tek",
+        "translated": false,
+        "category": "tecnologia",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "OpenAI permite criar e testar aplicações para iPhone diretamente no telemóvel",
@@ -1771,40 +1756,55 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Monitor OLED 5K2K da LG chega aos 1.700 nits. Modelo de 45 polegadas em estreia na CES 2027",
-        "url": "https://tek.sapo.pt/noticias/computadores/artigos/monitor-oled-5k2k-da-lg-chega-aos-1-700-nits-modelo-de-45-polegadas-em-estreia-na-ces-2027/",
-        "source": "SAPO Tek",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
-      },
-      {
-        "title": "Novo ano começa com fogos de artifício cósmicos e paisagens de outro mundo",
-        "url": "https://tek.sapo.pt/multimedia/artigos/novo-ano-comeca-com-fogos-de-artificio-cosmicos-e-paisagens-de-outro-mundo/",
-        "source": "SAPO Tek",
-        "translated": false,
-        "category": "tecnologia",
-        "summary": "",
-        "why": "",
-        "impact": "",
-        "impact_level": "médio",
-        "breaking": false,
-        "recomendacao": false,
-        "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       }
     ],
     "carreira": [
+      {
+        "title": "Release your font rage with our new game, Fontsmasher",
+        "url": "https://www.fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game",
+        "source": "Fast Company",
+        "translated": false,
+        "category": "carreira",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
+        "url": "https://www.fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum",
+        "source": "Fast Company",
+        "translated": false,
+        "category": "carreira",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
+      {
+        "title": "Watch out, YouTube: This free site turns the Internet Archive into live ’90s cable",
+        "url": "https://www.fastcompany.com/91661023/watch-internet-archive-video",
+        "source": "Fast Company",
+        "translated": false,
+        "category": "carreira",
+        "summary": "",
+        "why": "",
+        "impact": "",
+        "impact_level": "médio",
+        "breaking": false,
+        "recomendacao": false,
+        "enriched": false,
+        "date": "2027-01-02T14:15:11.643223+00:00"
+      },
       {
         "title": "7 Things to Stop Doing in 2027",
         "url": "/2026/12/7-things-to-stop-doing-in-2027",
@@ -1818,7 +1818,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "The 10 Most Popular HBR Articles of December 2026",
@@ -1833,7 +1833,7 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       },
       {
         "title": "A Year of “Life’s Work” Interviews",
@@ -1848,13 +1848,13 @@
         "breaking": false,
         "recomendacao": false,
         "enriched": false,
-        "date": "2027-01-01T23:15:21.931570+00:00"
+        "date": "2027-01-02T14:15:11.643223+00:00"
       }
     ],
     "recomendacao": []
   },
   "summary": {
-    "headline": "Briefing de 1 de Janeiro de 2027",
+    "headline": "Briefing de 2 de Janeiro de 2027",
     "items": []
   },
   "connections": [],
@@ -1897,23 +1897,23 @@
     {
       "symbol": "EURUSD=X",
       "label": "EUR/USD",
-      "price": 1.05,
-      "change_pct": -0.5,
+      "price": 1.06,
+      "change_pct": -0.3,
       "up": false
     },
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": 47244.75,
-      "change_pct": -4.21,
+      "price": 46668.58,
+      "change_pct": -1.43,
       "up": false
     }
   ],
   "portfolio_analysis": {
-    "total_change_pct": -1.13,
+    "total_change_pct": -0.7,
     "sentiment": "negativo",
     "what_happened": "Mercado em baixa: Tesla sobem; Apple, Microsoft, NVIDIA descem.",
-    "what_to_do": "Rever exposição a activos voláteis.",
+    "what_to_do": "Manter posições.",
     "risks": "Volatilidade normal.",
     "tips": [
       {
